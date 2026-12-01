@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-01",
+ "updated": "2026-12-01T17:48:20.372163+00:00",
+ "quotes": [
+  {
+   "name": "Nifty 50",
+   "price": 25893.25,
+   "change_pct": 0.29
+  },
+  {
+   "name": "Sensex",
+   "price": 84483.08,
+   "change_pct": 0.65
+  },
+  {
+   "name": "S&P 500",
+   "price": 7402.6,
+   "change_pct": 2.29
+  },
+  {
+   "name": "Nasdaq",
+   "price": 24765.88,
+   "change_pct": 2.81
+  },
+  {
+   "name": "USD/INR",
+   "price": 92.49,
+   "change_pct": -0.34
+  },
+  {
+   "name": "Gold (USD)",
+   "price": 3629.8,
+   "change_pct": 2.66
+  }
+ ],
+ "india": [
+  {
+   "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
+   "link": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
+   "source": "Business Standard",
+   "published": "2026-12-01T17:26:32+00:00",
+   "snippet": "Derivatives activity was muted due to regulatory changes, uncertain market direction"
+  },
+  {
+   "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlExdUtTbkw3MTQ2UGxlclVnb3p0dExsNTA5UWZwdTBCWkI4czlDQzlLLXhTN1NvQldJZGlOQWZNeVNQQlQ1c0pmdzN3UVZCOUtWenAtVmRqak5CT0gxU1JsUy1hRFI0ZEFpb0QxWGI5aDM0aXpVLVR6MEZSdks1NzBfT3BkNWJqU2VTSHhGRzFnZ3hTNTV3bGJtX3NNekRwMkdOQnZ0Q3pjaFNJWENoUVVDU01EclV1T09aeDJrTVBRNW45eFA1bHJZTEtvQjhZLUctNmhxUdIB3AFBVV95cUxPUTU1QkdkNjJJdFA2cWM5R2RxRDFoNTFIUzF1cG13eWNZRDJHRzhjdHdaMWxSTGdQaXNJVkpaVy1HNTBMMU9aS3VseXA4RlVqV0dyQWpwTlVrYll0N3dscGhNQmJmX2x3NXBadzk4ZHEwMDV4Tzh3VTU4c3MxcFFfRGlxS2wtUnY4MmZDWmE4RzF5NkZFTG5tT2dfZjVkbFc2ZnMxMG4xdmVCc1IySGwyTkh4Wm9CNTFjN2RKMXFHZlVLTTJFRlJ6V0h2blFhc0ltVmhWY2lkVFZ4b2c3?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-01T17:26:32+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Top10@10: Sensex sinks 538 points, Tata scraps ₹28,000-crore deal, Delimitation Bill passes",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHRKOTNVSFdwMFBLZThxNGJEcmZ1ZmdMYkkwVmlsbjVabjNhNGIxZkV5elIwaC1SdjU3dUd1THc3RUx6MXpVODJOS045c0d6TnJWTkpGLW1Tc1RsTk4yNGt4RnVXR0xtUXFIcVBqRTBLSlQ1QmQ5WTZjNnRSTHk5YlpaZ3gzMGtmRXM5djNJbjJBMVhrc1czR29xY0JTYlJzUThqSXhxNHloQ3JUY2RfeU5IUmVnclVkWXI3RHJibDlKUXZVUnlKQlB5Z003NGfSAdQBQVVfeXFMUHpBeFE4WUN0RkVpLXpfUzBiS0ZHQjZWeWpWUlpCeWl3UlYxQjhpdF9KWlFXSFVmRXpwYU4zZVI1Z3lfQjhQdUw4WFdVck1qZjk2ZlRWSGFldVZEeEdLRVdhOHM3bkRYWW9Ga1NBeVBpYVZkSmVjN2I0eXk5WFphNEhaRzdjX2F3N0xFVGZQM05RN1gyVUpWYUdvRHdHMkhjYnNkZVROWHRxbUY0MnplYjhvV05GR0lLOTRGYmREY0Q5cERwN3pLVzduaWxGVlJLNW54czI?oc=5",
+   "source": "CNBC TV18",
+   "published": "2026-12-01T16:31:14+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Sensex drops over 500 points, Nifty loses 257 points amid oil price concerns",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPazlKelptSHlOT01FZXJEUkVuVWJkZWRZTkgwdlNZNnR4WWNIcDNzN2xtZnloM0pkQXc1ZG83c1Z2N1NacFZnZVVkQWRJRlZ1b3NCdGM0U1d3TkdmMHphWThua2lWUUFuUGpxX1Y2emZlWnhFNW1VQmRtMV9lNDhJSFQ0LWZhUVJpeGxXN1JRMkhybkV5blZTVkd2VUVBU2lmN1JwMzZVd2pvTk1NVUd2dGJVd3JHUTJGYXlSeDl1WmtMdw?oc=5",
+   "source": "Investment Guru India",
+   "published": "2026-12-01T16:18:15+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
+   "source": "INDIA New England News",
+   "published": "2026-12-01T16:07:22+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Dec 01: Sensex Sheds 538 Pts, Nifty Slips Below 25,900 as Profit Booking, Crude Oil Concerns Weigh",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTVVWmh3RnRXakl2UmZFMEVZT1dWTFZBVExRVnM3ZzlmQy1sSEhqUkN2S2ZCRGlLaTc3SDBYWnZXc3dMRURwM3FjSk15VnRneHBWMUM4aDNsOU9ZOEZDZ1FZWGp1eWQ5NFh5V0l3d2FNWEstU2ptbmgxN3NRZ1ZCM2FwcHhIdmlzMDZfS2EtNWNUTnVWOFNzekFSc3lWX214QkxuWXg2NEZZWVg3eUlsS2xuX3lRdlp0SV9GU1lmVQ?oc=5",
+   "source": "The Indian Awaaz",
+   "published": "2026-12-01T15:48:23+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+   "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+   "source": "Mint",
+   "published": "2026-12-01T15:47:41+00:00",
+   "snippet": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1."
+  },
+  {
+   "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
+   "source": "Economic Times",
+   "published": "2026-12-01T15:47:02+00:00",
+   "snippet": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bulli..."
+  },
+  {
+   "title": "Market rallies at record high; Nifty Bank Index adds over 3%",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHlYOHNyNFdDZGFhUVFkUXhOREFuYmFlekN0emhZeEdvVWR3TGdacjkyYVBWSHpYeHdBRC1qbmllako3SG9xV2FlNnRWVXlmcFNzZDI1UDhvMUN2MGo0akdrcjBjTXMxMTRlN2VNYlgtUS1jUEpaTGJ6ckthaVdtYzZQME5vX3NFQU1nbTM3ajZZUmwwZVliMjQ4QVZnXzVsUlJCdFdzLVNNQ1RxdmliYXVPaC1QakNCWVHSAboBQVVfeXFMT0h5WDhzcjRXQ2RhYVFRZFF4TkRBbmJhZXpDdHpoWXhHb1Vkd0xnWnI5MmFQVkh6WHh3QUQtam5pZWpKN0hvcVdhZTZ0VlV5ZnBTc2QyNVA4bzFDdjBqNGpHa3IwY01zMTE0ZTdlTWJYLVEtY1BKWkxienJLYWlXbWM2UDBOb19zRUFNZ20zN2o2WVJsMGVZYjI0OEFWZ181bFJSQnRXcy1TTUNUcXZpYmF1T2gtUGpDQllR?oc=5",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "published": "2026-12-01T15:29:11+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+   "source": "Kotak Neo",
+   "published": "2026-12-01T15:25:18+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+   "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
+   "source": "Economic Times",
+   "published": "2026-12-01T15:08:51+00:00",
+   "snippet": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 billion rupees in equity..."
+  },
+  {
+   "title": "S&P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
+   "source": "Economic Times",
+   "published": "2026-12-01T15:07:29+00:00",
+   "snippet": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&P 500, and Nasdaq Composite celebrated gains, marking a resurgence in inv..."
+  },
+  {
+   "title": "F&O Buildup Report Dec 1: 87 Short Buildup Stocks as Nifty Ends Near Max Pain",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0NxWGN1cmxRNjJVaXlIa0lpMW1fM0ZFVWcybVFReFU2aEpmLWhQOWhieGNlY0pGYjhWY2UtRHk4LUlIUUtIREVZX3l3WjY3Q0dCSlZkdzR0czkzT2h6WnBsRHUwcDJCb1dtRm16NDg2d3JfeUdlcXFKU3QzaUs5MXJ3?oc=5",
+   "source": "NiftyTrader",
+   "published": "2026-12-01T15:06:35+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Block Deal: Why Lenskart shares will remain in focus on Wednesday, December 2? Check details, stock returns",
+   "link": "https://www.livemint.com/market/stock-market-news/block-deal-why-lenskart-shares-will-remain-in-focus-on-wednesday-december-2-check-details-stock-returns-11796135375462.html",
+   "source": "Mint",
+   "published": "2026-12-01T14:53:31+00:00",
+   "snippet": "Block deal: Lenskart shares declined 5.65% during Tuesday's trading session, closing at ₹728.50 apiece on the NSE."
+  },
+  {
+   "title": "Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in",
+   "link": "https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html",
+   "source": "Mint",
+   "published": "2026-12-01T14:47:39+00:00",
+   "snippet": "SoftBank affiliates are selling stakes worth $352 million in Meesho and Lenskart, while a Vijay Shekhar Sharma-linked entity is planning a $241 million stake sale in Paytm parent One 97 Communications."
+  }
+ ],
+ "usa": [
+  {
+   "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWRWU2VEakhiMGZEaDc2emp5azhHMTA0TW1Gc2tSVWVGa3FqcV9tZ0xGR2h3SlVMVnJLNTI4c0xWMEdfQTVuMG80d25ZN2pRR3RkeDJWNGVGUXphWTFvMFV0NG9hNVFzVnY1TWZpVzlkbDlISmRXMkgxUWNDNElSX0UwYXROM1pqUFl4WW1zZjNzdXlSN1U4OWs2V21EaVJ6czNlU25uRlAzZ0RJRXJiVjI5MGR2QWlyYUFOUXJkRjIwTzQ?oc=5",
+   "source": "Investor's Business Daily",
+   "published": "2026-12-01T17:34:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzZKeTBJM29pYktRWmh1VkxTZ09GTXNfQi1tZy1jZVhxdk05SzVTVk5MdWEtVXBVN3hlc0NyT3kwZGNjTkx1dktwTXpVTjJSVWcyczdocnRqbUxrNEM5blB0LWpnbzBvLVNYV2dQNWpKR3lIcTdjWlM5RXIwMnVqNC1JOFJSLW5OQUsyWGlaRHV5cWdkZzAwc3FIeFluenE2cTNVb051YjVhbW1ycGE3al9rdzFDc0xGNTdZRVJn?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-01T17:30:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORE44M1I0cHJORnJTdWhlRzZpYUdza3BWYjQ4QmhyQWwyRU1nRDdMUWlrdWxCNHMyb1N6QmFlYmdWWWV5bjZYXzVvUklYZ0pTcTY2bG1Lc1J4dEtqR08tZzlkb0hNV2l5cjJxNjFBaGNKS2dMekNHaDAxVkVtVV9tdFlfNVFVY005c2ZKSTJoenZSZw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:18:13+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "These 3 Financial Stocks Just Gave Dividend Investors a Raise",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjRtMFZfWGQ1eTFoRkpWUG1IUlNDeldIZEdzNHd0dWRKelozMU9vOGgzbThabmpCYXB2bDktcGRlNW9CQXBtaVNlWnlhcTlZUGkzZmUyMC1vZ2gxaXd3cHBTRGI4S2NON1U4NS1WbjFtaTRSY3B2aFE1bm51VTdoVjhIU2dybEhSbjFQNy1TbEdhT1gza0I1Qg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:17:39+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-01T17:15:00+00:00",
+   "snippet": "“She had unmonitored access to their entire estate but denied taking anything.”"
+  },
+  {
+   "title": "Stock Market and Mortgage Rates Keep on Rising",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWVLYXh5LVpDNkc2dERrOEM3SXlWRFJqbDV0bUw0YmN5eWJvTmNKMzhMOTFscmJ2TDhkMHE3Tmc5M0NsZTRSaHl3S2dCVXBTZTEzNDVzQWRocWNIc0tFV3BOcnpvQnREcVpBUThFMEhNWWl0TU93bkQtanozemttZGQwcUlHa0tTSjRkcGVR?oc=5",
+   "source": "The Truth About Mortgage",
+   "published": "2026-12-01T17:13:26+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Australian Penny Stocks To Own In December 2026",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTF92WFVpS2RqR0h2U0psUVBDZW1YdlFjRmtkNGpYeEw1VlJPcXVGLWg5bDRtZlVpdk02anMzMl9sUzZkNU9BZnM3NWtjUERTUEV6MmxydlZGdnQyaFR6cm1vdWJfcGhFTW1wTnV2b2ZPSFhXbXVYVEtEcjF1dFlKTWZlOHBvRHRVbU9vdERxdndnOFVfVHF6c21lWV8yLWwtc0lj?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:10:19+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "source": "CNBC",
+   "published": "2026-12-01T17:09:44+00:00",
+   "snippet": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested."
+  },
+  {
+   "title": "Broadcom (AVGO) Rebounds On AI Optimism, Is The Discount To Fair Value Justified?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWdtYWJGZlpPMlpBVGwxNXlSYXR1cXFzUXF2M3dyaGN5aklxSThQVmM2R2JVRkpIRG8wYVpUZEV1QkVvVWpZWnJiU0c5NW4wQ2RwSFFxTkZyTTR1SlUyRVZYc01zdnh2RXhyLXBKcTdteEEzdndDTWNqXzFPblVxWF9XYnltOXlUQlZneFAyWUVfeGhmUHl4djRiTDEyMHZq?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:09:10+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "If Palantir Maintains Its Growth, Here’s What Its Stock Could Be Worth in 2030",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY19PaVpXeThMbFg4N2tBV194R0p4MUw3SXBuejRVUTVsSHNQNDdiRmhRc3VTUS1yQV9GYXVIRy1aemNieXN1cWUxSEFuUkhwYk9NYzlkQnRELWRVSzl0WUZ2RzRUMF9Uc2c4a3l2alA5S21mRzJoaktKN2FTb0wzOFdkOC12X09iVnJZMERIQW1RMVE3M1BIV1ZzWFZvdFBNUDludQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:04:14+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Lululemon Was the S&P 500’s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQy1jUVlyYWJpdFZkRnNYbHJHSndKSTk4OHNXeUJ5QnY2SHpFYW9EVlhEekZVRUZSbGJfdFhDRjhabmEwUTBfVlI3dG5VV29IV1QyajNVWUJrVGplNEFybFN3RThoUE1BajNjZk1PTjZJd0lVQ0JZNWJMNmpKTjNrWm4ybXRVLWw1QUVNUG5LY191MGJLNXBR?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:03:51+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Report of transactions of shares and related securities of Bavarian Nordic by persons holding managerial responsibilities and/or persons/companies closely associated with such",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0xQUE1DclBocXp1b09iWnd5Z0gyM010QkJORkQtcXduVGdYNUIzWFFNeDN0elV0cHZSeUR1RTZ2NjRTNTcwa05UQ1BXYjBkQ2tqZllObTJENUI4c3JOUk5WY3dxNlVyTncwNkNEbUxDeWJHRV9fQWlDOUZ3UFdEZVdjejBfaTNxSXE4SXFiQmVNYkNYN1BuQnlPbktZOU16WTQ5eUZSQ1dGZTA3T1lz?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T17:00:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHQ5ZDF5R2JCYkI3MXFfYkgyRXBTV1JiUGluSVlEc0VNVEg3bHRzWG5ZTzNRZXdXaG10UkMxa2JwS1lleWVBTWdTek9DaDZkTDdxa0ZNa1ZpOGZBQTVBQW9yNUVyS2MyN09RTi0zN0Y2bUdBUUctY1BRTGo5dkJ1RlBwTjR6VTdodU1lUE5iXzlUV2EzX0JXOHFqUUhXUk5CQ29v?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T16:57:26+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "UK's FTSE 100 hits two-week high on miners, energy boost",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-01T16:56:56+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stocks climb as post-Nvidia tech rebound holds",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjhYQzhIVTRmNnRDNmdUemRvb1NWQXppTUNvbDVpQWV5SlR6SnlkbVoyUlZ2M3ZLTUhvcHItQm8zUDJ1OTNFTFFjZmxwUnRHVHlCRm9Xb0xhLU5rMWpIMkNRWTBYOFlKVzRVaUw2Qjg3SjZpY2NlSFZlc1lLRWF3QzUzakR6RzgycS1Fbk1yRWIxbGJmeDYwRzRxOA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-01T16:54:58+00:00",
+   "snippet": ""
+  }
+ ]
+}
