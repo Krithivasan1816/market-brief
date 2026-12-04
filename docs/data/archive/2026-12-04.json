@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-04",
+ "updated": "2026-12-04T02:18:59.606226+00:00",
+ "quotes": [
+  {
+   "name": "Nifty 50",
+   "price": 25648.5,
+   "change_pct": 0.16
+  },
+  {
+   "name": "Sensex",
+   "price": 83367.37,
+   "change_pct": 0.03
+  },
+  {
+   "name": "S&P 500",
+   "price": 7405.98,
+   "change_pct": 3.11
+  },
+  {
+   "name": "Nasdaq",
+   "price": 24773.02,
+   "change_pct": 5.03
+  },
+  {
+   "name": "USD/INR",
+   "price": 92.87,
+   "change_pct": -0.12
+  },
+  {
+   "name": "Gold (USD)",
+   "price": 3749.8,
+   "change_pct": 2.29
+  }
+ ],
+ "india": [
+  {
+   "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+   "source": "Mint",
+   "published": "2026-12-04T02:07:42+00:00",
+   "snippet": "Indian equities are expected to trade cautiously ahead of the RBI’s monetary policy decision, with Nifty support near 25,500 and resistance around 25,800. Asian markets rose on strength in semiconductor stocks, while US..."
+  },
+  {
+   "title": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
+   "link": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+   "source": "Mint",
+   "published": "2026-12-04T01:33:07+00:00",
+   "snippet": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defining technology trade..."
+  },
+  {
+   "title": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact",
+   "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
+   "source": "Mint",
+   "published": "2026-12-04T01:15:37+00:00",
+   "snippet": "RBI MPC Meeting LIVE: Governor Sanjay Malhotra is expected to announce the monetary policy decision today, December 4, at 10 am IST. The announcement will include the decision on the benchmark repo rate, the monetary pol..."
+  },
+  {
+   "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
+   "link": "https://www.livemint.com/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
+   "source": "Mint",
+   "published": "2026-12-04T01:05:36+00:00",
+   "snippet": "Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy."
+  },
+  {
+   "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+   "source": "Economic Times",
+   "published": "2026-12-04T01:03:49+00:00",
+   "snippet": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bul..."
+  },
+  {
+   "title": "Raja Venkatraman recommends three stocks for 4 December",
+   "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-4-december-11796344975311.html",
+   "source": "Mint",
+   "published": "2026-12-04T01:00:40+00:00",
+   "snippet": "Market expert Raja Venkatraman shares his top stock picks for 4 December. Here’s his technical outlook and trade strategy."
+  },
+  {
+   "title": "Day Trading Guide for December 4, 2026: Intraday supports, resistances for Nifty 50 stocks",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmVVUmZXRXNTSWxua3lIS0dpcy1mSUlYWkpveEZ5STRvdTZFU2dEYUQtbWJIejhIS29TY2xobUtwS0gzam5OdFB0WVhUUlhYaGFKWWdVU080STZybW5VQVBkOUdkemt3blVzVGZSajZHdTRDdVNGY05wc2RPWlZ6bXprSG9TRlo0b01PR0VvSDZMeW5jUVhGUmM4R1pJMkdDQURfVU9Eckhtc0xsakhQeXl5cVotbzRhRHc?oc=5",
+   "source": "BusinessLine",
+   "published": "2026-12-04T00:57:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "FPIs turn cautious ahead of RBI MPC policy decision",
+   "link": "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html",
+   "source": "Mint",
+   "published": "2026-12-04T00:30:39+00:00",
+   "snippet": "FPIs sell shares for the first time on Thursday after 21 straight sessions of buying; raise hedges in derivatives market amid concerns which market experts term an overreaction"
+  },
+  {
+   "title": "Stock recommendations for 4 December from MarketSmith India",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-4-december-from-marketsmith-india-11796309596527.html",
+   "source": "Mint",
+   "published": "2026-12-04T00:30:36+00:00",
+   "snippet": "MarketSmith India reveals its top stock recommendations for today, 4 December. Get expert insights into the best-performing stocks to guide your investment decisions."
+  },
+  {
+   "title": "BSE SENSEX Falls 263 Points to 83,367.37 as Investors Brace for RBI Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlNwMHdJS2EtTGFYS0pxVmxUZExkb1lIWmRraDI1VHJDR3JidlN6Q0Y3X0pQXzlyMnd0T183NV96U25mOUlwZERCN2NTWG44V1U5ZGs1N3JwUVJCYkswQm1NR3AwWER2cG5rWWI4SlE4VkNyaVNKYmphbGlsOGhNLXlYakUyUnA1VWszZzB5enhwYXdJakJscW5jbXVCTHNadEJDMGdqbVNuWlY0bWRpRlpB?oc=5",
+   "source": "BBN Times",
+   "published": "2026-12-04T00:29:14+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
+   "link": "https://www.livemint.com/market/cryptos-crisis-of-faith-deepens-as-ai-threatens-to-crack-code-11796343598023.html",
+   "source": "Mint",
+   "published": "2026-12-04T00:19:57+00:00",
+   "snippet": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnishe..."
+  },
+  {
+   "title": "Copper Extends Recovery in Choppy Trading as Markets Swing",
+   "link": "https://www.livemint.com/market/copper-extends-recovery-in-choppy-trading-as-markets-swing-11796343164591.html",
+   "source": "Mint",
+   "published": "2026-12-04T00:12:44+00:00",
+   "snippet": "Copper extended its rebound from last month’s selloff in volatile trading as a rout in Bitcoin and swings in technology stocks reflected investor unease over the outlook for artificial intelligence."
+  },
+  {
+   "title": "Stock markets fall for 3rd day; Sensex declines 263 points",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnpWSXY0ZHZ1LUhtRktWN0R6dEpkbFotRUxvblJ2aHBQUWx6amVxZ3Vsa0w4MkpEUzB6Wm5zRDR2NUJBc2M1bmhhaGs4S3B2bjB0Mno4eERiOEl0R1pqX1NXcXY1bGJrMFRkYUM1Q1V5RmNvX0ppQ3hxMGZkRXdWSDlhOFk4RmpEdXdmZDh0QUQ4d29BaUHSAaMBQVVfeXFMTUN4ZGpOblBxUzJzY3ZVamRaVG8xT1poSExGd2VpYkc0azF1ZEZkaVlXbTM1NXN6ek9VcFBLNTNma0dndkQ4RTgxcmJPNm1kSDdRaHp4RDdnak1Cdy1pa3RTaWpaQjBkOV8zM2NNQVhacTZIeE9lblk4bnZfRUpQTXdOcDdaRUVjc1VJSTkzQUhtUW9jUzM3SVdqQkd6bnBzLWdsbw?oc=5",
+   "source": "The Pioneer",
+   "published": "2026-12-03T23:07:56+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Bitcoin’s Quantum Reckoning Poses Risk to a Third of Its Supply",
+   "link": "https://www.livemint.com/market/bitcoins-quantum-reckoning-poses-risk-to-a-third-of-its-supply-11796333111550.html",
+   "source": "Mint",
+   "published": "2026-12-03T21:25:11+00:00",
+   "snippet": "To understand the fear rippling through the crypto market, consider one number: Roughly a third of all Bitcoin in circulation may be vulnerable to theft should quantum computers eventually become powerful enough to break..."
+  },
+  {
+   "title": "Sensex surges over 400 points, Nifty crosses 25,800 as markets rebound on cooling oil prices",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ00yOEhQRkdScEJuSXRob1R4R0dad25KN1J4SlE5UVNTY2ZFXzBqUWxoWGdnYllwYU5rNGh2dmUtWHRTelNWaGE0UG5wQ1R4S0xTWC03Sk9fM3h3VzN3YnFjczhxcFRYcnpjdW9iclJ4WVp1blhJYzFtTzJMQ0FaMGkyRkFmdWNMRzFNb3Y4NV8xNkJLWXR4RkRvWFM2RkNGdkd0SHhyb2VoXzYwc0ZaWDdUb2drUnU3RFZZbzVXai1GVTl4ZHIxMTkxR09CLTVia3J2ZW5VZnZFY2FKYXdF0gHkAUFVX3lxTE1vMnVqRWZBNThQOG1Ua1VHTzNldWc4aFJVY2JHTV83dnhTV1pfUjR5blpRVmZrUTFNQmZ6LWpHN3BRclY0ODJkaFI2Ymx5czl5a2tsdlpzQWU2NUU0aFhzZzBVRFMwVEVZRFhENU1jNWhmWnVMQnYtSGNCSEM5Z2dWaFRQZENScUFkRTZLaUFPZFR1NEs4ZERvc0xSUVV4dWZTMHRlTUNaRXJaaG9vc1J5ZmtFSkNVTEE1cmhlUFpxc0VJTUhock9LSERuQXZCTDBsRTN1SlpndXNKQnR2R0lDZHowNg?oc=5",
+   "source": "ETCFO.com",
+   "published": "2026-12-03T20:59:59+00:00",
+   "snippet": ""
+  }
+ ],
+ "usa": [
+  {
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC",
+   "published": "2026-12-04T02:13:48+00:00",
+   "snippet": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC."
+  },
+  {
+   "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+   "source": "Bloomberg",
+   "published": "2026-12-04T01:59:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-04T01:45:00+00:00",
+   "snippet": "“The paucity of her personal details makes it impossible to stand in judgment.”"
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-04T01:30:00+00:00",
+   "snippet": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
+  },
+  {
+   "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T01:22:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Why Science Applications International Stock Triumphed on Thursday",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnF0clRrSzB0RmJkdmozdzBveWZLTnRMbzJvX3RRVjZ0RlhXZDRVaDNXVEtKbU5FVkRHOHdPeE1mdEh6d1FyLW5fSzQxRGY0bzBRR3BRMUpuVTdpYVpxcjQ5Z29FNzBlTU9mUDNtb3BXVzVPTEJsQ2p6WnU4YjNhRWpGZ25vbkloZXJ5MGdNc2w2OTlLU3lLUGhOVQ?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-04T01:14:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Why Science Applications International Stock Triumphed on Thursday",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGZyN0sxQkdibV90dWg2RkowUkgxaE5LNmNYSFh0VVNHVDY3NEk4cFlVbFVSeVlpc09RUUY3bUVna1FwbnFJajVzbEExVVdHOEpVUmRVOWRPR1plWXNQV3o0cUJrbFQzVnp4SVJGb1ZqaWxneFQ2YjlhNWRMd0doMTVuYjhDaVlDakI2MldpMGR4MERiTGNQNUhURXVFc29SS21hb094Q2tRbUZnWlE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T01:14:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Dividend Raise Could Be A Game Changer For Main Street Capital Stock (MAIN)",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3llZFR5NWxZa2FLdGdNXzg4MEd5dGN5RnhpeElEMWdzREM5eFVlcy1PTm54Z0RKa2VmUXA2UWRlT205VlU5YUNrTW5NYlpRQnFGTWxpMnpWa2VmQVB3VnVDUGw3S0E4elVqSGxyS3U4MS1DOXAxNXJ6SUVWVVFVb3VSVV8xUHdmYl8zS21sOFptRXpyNV9CQXlGV3hxZGs?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T01:13:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Simon Property Group (SPG) Stock Could Be A Bargain Based On Cash Flow",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1ZzRmFNdG12NXIwUzlibnd5aVZmbWRCdWV5ZVVUbFJFRjNzQy1EWVoxZ3BkWlkzeHlmTWpBUTl1SXo5MDlZdUg2TmNrNFF2SktRUDlqTUdxc0ppQ0pZMHZvMWFzZFNwdDF0MWdITk05bkRsWDFIWlU4OEFtamROd19XNS1wZ0NWNmxVS2FWOG51bFp1VWdSc2pvUQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T01:11:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXpLVE54RG1BeERJZ2pmRUo2U1YtLUNEenlQa3VTWGNnN1B0bS1Lam5NRjVZYk1ub1FMQmd4cFFKMmtMcWhiNDBKUHNkcjU4SzBoTmVRZGlscHFEbnYyN055RlEzV0sxUElFdDZ0SmpVWXhYcS1SY2VlWUs4X2xVUU43MUx1QnRvd25IeG1NTmZpa25TTDV4US1B?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T01:09:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Dow Futures Fall After Indexes Show Resilience; Five New Buys",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
+   "source": "Investor's Business Daily",
+   "published": "2026-12-04T01:07:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "China Stock Market May Tick Higher On Friday",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ja2V5eDQ4T3hyY1ZMQTFxOFJQQm1Md1c1RGRMUVphWEhWZHdYdXRwOXRjUVg0ZXJDOTVmSGI1VDlhazA0REZNbWhRWExndGNoME93UjFFMnlucHF6UVBtOXV4OTJrNkdycnpRSmxhSEQzT1BBOFlETzMyZVZRQQ?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-04T01:04:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1HSAXtBVV95cUxNbFJxVUMxNXZlWDhuZDdjUHR0b2dFYTNUc3BURms0RmZON1FJNkRqYmx4WHk0OGZMT2VtUXVKeFNpdDFrQ3B0Y2FwUkdaTHVyeTVFd2d4a0F0NnlRaGVKMVB1QVN0VTN3aFQ0VnFuU2g1b0ltMDVJY1p5dFE?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-04T00:53:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Asia stock market open: Stocks push higher but US jobs report looms large",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3I0Um1penRBdzh6dlR5cElZY2hwQU9lclRjZjlUSUl5RXZpb2lUWFJlemJEREppMDFBYUdILXhONXRyeFQ4M0lqbVgzdk1fZ2ZVOHZZZnQ0bmZjc3VDX09MbkgzNnN1UUN5d042TTdCc3ZqQzl2ZkExZVV5d21zeGRjR2pRUHp2QTYxMWN4UThPZlNJbHh6dEJjMmg0cDdHMzZIZ0pleERXdw?oc=5",
+   "source": "investingLive",
+   "published": "2026-12-04T00:35:50+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "The Dollar Is Warning of a Jobs Report the Stock Market Isn’t Ready For",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2lKVFp2ODYyZ1M2SUdVbG0xSkFWNmJPeVVzWnZOMHpPaDUzNGFKdl9aOTlDZG1rVVFnNm83X3lKRzhUZ0UzeEsxVktnUnlLakJtcENXbDlRQXo1Y01lVUZKTktLV3ZvQThVVFA5V0E2ZnJtRlBSUEtzeVRlcWhFajAtczh6M29wcjRHdW9vc2pPTHB3Zkl2ZEROMlRQY0ZUN08yTGdKX2c?oc=5",
+   "source": "Mott Capital Management",
+   "published": "2026-12-04T00:33:12+00:00",
+   "snippet": ""
+  }
+ ]
+}
