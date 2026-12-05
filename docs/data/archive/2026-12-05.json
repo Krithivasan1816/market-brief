@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-05",
+ "updated": "2026-12-05T09:30:39.394200+00:00",
+ "quotes": [
+  {
+   "name": "Nifty 50",
+   "price": 25698.9,
+   "change_pct": -1.73
+  },
+  {
+   "name": "Sensex",
+   "price": 83796.94,
+   "change_pct": -1.44
+  },
+  {
+   "name": "S&P 500",
+   "price": 7297.07,
+   "change_pct": -0.01
+  },
+  {
+   "name": "Nasdaq",
+   "price": 24186.78,
+   "change_pct": 0.24
+  },
+  {
+   "name": "USD/INR",
+   "price": 92.98,
+   "change_pct": -0.01
+  },
+  {
+   "name": "Gold (USD)",
+   "price": 3783.3,
+   "change_pct": 3.21
+  }
+ ],
+ "india": [
+  {
+   "title": "Gold price forecast: FXEmpire sees potential rally towards ₹1.45 lakh/10 grams as bullion reclaims key average",
+   "link": "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html",
+   "source": "Mint",
+   "published": "2026-12-05T09:25:57+00:00",
+   "snippet": "Gold rose 1.4% to a more than two-week high and gained 3.6% for the week after weaker-than-expected US jobs data eased concerns about persistently high interest rates. FXEmpire sees a potential technical target of $4,859..."
+  },
+  {
+   "title": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tPRy1jb3VRVlFmTzJnVHpaMG5FY1psbVZ5MjNmNjlPZ2t0bk1SSWZYLUhNYjdZY2RwRXJLTFVCQXp6R2d1R2I2S0ZQNC0yTVotZ3pYbmlqQVhaUjBKNTltOUYyZ3RtRnNaVUtFeTk3anU5MUktaWxaNklGa3otN215UTY5alFuOC1PRnFzNmJ4dy1GMzBta1UzOHc1MEVnOTUtMmN6bHF1VEZ6WFB6SkQ0TDhvYTBBREhnWjlTZTFjM2ZWY0JJ?oc=5",
+   "source": "ANI News",
+   "published": "2026-12-05T09:21:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Nifty, Sensex rebound on a weekly basis from losses over profit booking",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFRmd1pKN2REUnAyMEVaalpsWlBmcnljdVNKcVAtVl85TmU3VFEwOVM4dVNiWDMtMFE1NnpTOGhFQm9qclYtYzQyVTEzWHUydVJkTHpXQjl5ZlVhYzhQc2lDLWYyT1NVbnhULWRSOGxEbksxSU03YkI3UGhiemhXaWhSSWtROFhlcFliQnNFWFlqd05EVDh4VHZzemtuRlVhVmtZMXFudzgwZ9IBtwFBVV95cUxQcjNtdzlKWjYwZ1dXeTRyTFp3WGFiQktTUDBKMVBrWEpxRElacDNYbVZVZ2ZRQ216QWFWekhKRFpaSFcyVjVrOFAtUjh1bzJDQmoxYkM4YnlKSE10M3R0N0ltSnI1ZHBYVlphaHZIOUxrTm1MUWFnTzhfbkdOLTVWMVdDWjgtZTdCX3h6a25YTnZoSS1QSkozeC1MZkNBWHk1MFR1V0J1TTc3ZU5IeWxzVzJ6aXNIZWs?oc=5",
+   "source": "DT Next",
+   "published": "2026-12-05T09:13:40+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under ₹200 | Target, SL",
+   "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
+   "source": "Mint",
+   "published": "2026-12-05T09:10:52+00:00",
+   "snippet": "Stok market prediction: Mehul Kothari of Anand Rathi believes that Dalal Street bias is cautious and one should avoid taking fresh long positions"
+  },
+  {
+   "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+   "link": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+   "source": "Mint",
+   "published": "2026-12-05T09:03:32+00:00",
+   "snippet": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keepi..."
+  },
+  {
+   "title": "Stock Market Today, 5 December 2026: Sensex, Nifty Closed as Investors Assess Friday’s Market Recovery",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1BfSmRjNDR2cFdmR3BXTkxCZG5ub0c0eEQ3QjZpREcwWFl0SWQ4SEtxTFdlS1ZaNkNSaUlVazNheEdlMEF1RC1qQTd6bUlQY2RPazNfVzBTajBrM3RZMEtVNzhQdGZWejViZ0JtaE1Pb211TzVZbGJNMmRUdmFMV2p0VUI1bkIt?oc=5",
+   "source": "theopenpress.in",
+   "published": "2026-12-05T08:32:22+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stock Market Today, 5 December 2026: Sensex Jumps 430 Points, Nifty Closes Near 25,700 After RBI Rate Hike",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3U4eUJzajl4eEl1RFdXNmNOYXQ1ZDJQVWVHYlplQVN5WW8yOWpHOGJ5YTAzcGgxTk9lMlpuMHBXTGxOMUZ0NnB0d0g4MV9sRXluQWQzUm1rSVZFQXd5VTFkQjRsV0I0ZVQyRFJVeEtvOXY0YXd6WFNtTUdrRkFLbkdDdnIxZw?oc=5",
+   "source": "theopenpress.in",
+   "published": "2026-12-05T07:59:16+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Nasdaq, NYSE Arca, and more: 5 US stock exchanges to trade 23 hours a day from Dec 6: How 23/5 trading will work?",
+   "link": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
+   "source": "Mint",
+   "published": "2026-12-05T07:54:08+00:00",
+   "snippet": "Five US exchanges plan to launch 23/5 stock trading on December 6, giving investors access from Sunday evening to Friday evening, with a daily maintenance break. Availability will depend on brokers and eligible securitie..."
+  },
+  {
+   "title": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvd2FadGE2UE41MGZPci1jSGJhcFNzbUhJd0FRblJGLTA0OEVRUE1sMW1LTlNxV2M1X0MxTTRXVVQwOGNURmpPadIBTkFVX3lxTE1Zb0xqWlh3RkdWaktyM3Njem8wZFB4VFAtd0tuQklxeGM0cXI4VWVmaWVDb2hma2NNVldvUW1FM29oUFZrcElNdjVZZDZTUQ?oc=5",
+   "source": "ET Now",
+   "published": "2026-12-05T07:45:53+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Sensex Today: Sensex Ends 429 Points Higher at 83,796, Nifty Near 25,700 After RBI Hikes Repo Rate by 50 bps",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SMHFxNEFibi1IUDFDMlZVNlJ6ajQzRWRMODNVM1BBSFJsNjZDRDB5eFZKZXM1QlItdGwyVE94QkdYX1hkdVNHYmM0TUV3X3FNbG9YaUxtWjktV29CWjk2T0xkOURhQnN4WVQ2Nm9jNTU3WFloVXFGSg?oc=5",
+   "source": "Business Connect India",
+   "published": "2026-12-05T07:43:53+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+   "source": "Economic Times",
+   "published": "2026-12-05T07:34:33+00:00",
+   "snippet": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%."
+  },
+  {
+   "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+   "source": "Economic Times",
+   "published": "2026-12-05T07:27:14+00:00",
+   "snippet": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)"
+  },
+  {
+   "title": "SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date",
+   "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+   "source": "Mint",
+   "published": "2026-12-05T06:26:11+00:00",
+   "snippet": "From December 7, SEBI will shorten the Closing Auction Session to 10 minutes and extend eligible stocks’ regular trading to 3:30 pm. Expiring stock and index derivatives will settle using the 3 pm–3:30 pm VWAP, while exp..."
+  },
+  {
+   "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+   "source": "Kotak Neo",
+   "published": "2026-12-05T06:21:54+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
+   "source": "Economic Times",
+   "published": "2026-12-05T06:07:39+00:00",
+   "snippet": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient."
+  }
+ ],
+ "usa": [
+  {
+   "title": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQenY0SndYczlwejlySFJLeUdCNlB0a1BVd2cyOEtaSXVldWhaZDFwSnhjb0JBQ2NVTXNWWHA1VUJNSEpXcklLSFA4XzBvU21YaUtuUmhkUWY2LXg5c2g4Q1JvVUwwakYzRTNtcUw5MDd5UFdSYW82NFl0NmZrZU5MMF9lOGlPb1N5VHJHWERCZnNYNk5GclNJMw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T09:05:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "2 Payments Stocks to Buy and Hold Through 2036",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVVMyN3VyckF2cmhtaEJnVzBtNFp4V0ZZZll3ZTJJTG5qY3JZVFJ3LUdxM096eVkzSEFkc3dFbjUwRjZLZW92X2owTHNSMTJHVXZsMHlpUlIzSFBjNW4zMzFBcmlGcld5SjFOYjI2LVlIUzF2SUNGVEVCZllpbzd5WWFyNkRwZ1Y0Z0k2ejdicDl1akVfTzIxbHpn?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-05T09:00:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "23/5 stock markets: Nasdaq, NYSE rolling out expanded overnight trading hours",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTUttRDZWQmtpdjRKOVhuQURtZWhLejhmTzZuaGFrbnk2dVkteXk5MFI4NGJERU1QMmxGWkd3WmRtc2h0MWhQV0w5Y3haMDdUTHZ2MFNPLWVjd2NXWkF4WTNVdWpWMTBERFl1VTE5LWZFRUJuZ2NtZ1dnbHNNZXlCT1FoanEzdUswbFdhQkJnTHJDMlpCQi0zNW01VTN4OFdobTAxLS1nd3FfV2lLejExcWtybFdVbnQzS0VUOXhZMUNlTWtMTmxtQWpHVHFsa2RrR24zNWR2bjFiQTZNU3dTc1FIbktOekNwMU9MY0JEZm1nMXgtNWpj?oc=5",
+   "source": "yoursun.com",
+   "published": "2026-12-05T09:00:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Donald Trump is playing a dangerous game with the stock market",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnlDNmE5cEwtUkw2UzlLSFBON0gwRWFERzB3enpNVmdjN3Y3MUZvbXdZY2hFWmEwMGl6NHFRYl9FbDNCWlg0SWV6LTU4NFFKYnNIZTFiX2tzTy1NM2ZFcFlGZGNKdWttUktvNXYzeDY3a3hHQVVNaU9lcXoxWk9tcXdqT3NvRVVLbGljLUZpb3VMU2FHN0s2OWVCNmxyRXprZ2NmNVNZbw?oc=5",
+   "source": "The Telegraph",
+   "published": "2026-12-05T09:00:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVcxc3VQOXZ4a0xIRUFncENqaEJCa2NnUG1rUzE2TGg2VHFETDFzM21WTVd2cFp1ZUZzSmpIYVFFeHpORE84OGpEaW5YSjRLTTN3QjBZNmZpRG1aYjNiUGNzNEFmcm10Qjh4aXhxTXp1ZXI1U2FqYVV5UDBiQ1J6QWdmRWlXM1I0a3dXd3RSTjBaOUxnSnAtTV9CVlhuVTNldUVWdGh5VjRWQ19HUUx5d3Z3?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-05T09:00:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1hKUUlKakUyVXIxc2RtSGs5TlcxVTBFUzFsa2EwWUdGbzR2OUhxVkIxOTY3YTFfa1dna2FXZUNVOV9mTUZYMHZ0YjRNYndxY1JmSnVRWXp2NFJmQ1JRdVljREJrQ0duZUZtODhTT01xYmN5anp5Y2l4bWpReF9NQVhZRmJnN3RZQ3YzbF9WaklYRmNwQ3hoZHNydmZYWTBZSEpLWXZpVmpzTVZyUmJEU2lzdDBrZw?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-05T08:55:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHdORGwzUGpwQ1ExV1hSMnlCYWFzMlVCZnB3MzZjdS1RaTlJRFpjcnJ2bUlGQVFTdUdfdXBqZ2YzUWtzemhFMmwzcjZZUERWaVpKUkxYWmY3ZFRqQ0U1RnlheE1BVWdqVmkxb2NNWW5nNkd5d3Z0STkySXh2QmhNV21JOEhMWkZEMW94N1ZadGotcDhmV1JzQ3NNd3M5LXpr?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T08:25:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Vail Resorts (MTN) Stock May Be 40% Undervalued After Board Challenge",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSFlHYnhLY0ZsdU1IOXRzeV9XQmREeXN4OG51a3ExNTgwUThmSmlTYVRpcWJqUnpBWUFudEhiT0hEeV9uZVdZUlNkaVVjM3dKX3lrUWstYjlFLTN4aEZ1U1VFdjVrMGFJVktaOEFEWGg3SkJ2NU9FZGtQUG1uUDBhWmE1MGdaWGhobF9UUzYxblBGY0tGOHc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T08:13:33+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "META_TITLE_QUOTE",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T08:00:16+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Worried About an AI Bubble? This Is How Long It Took for Dot-Com Stocks to Recover.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVROSUpOTlpNZ1BaSlJncE1oblBoUlBhS2JQaG9ReHh4Z3YtUGVRWnk5dkdZMHQ5RldqcWFZNWVyYl9BMVZXNkxOc0IzUzlRVC1NOUNMTlkyTDhJUUFEUkdVRTZYeXNGc3FtSjItaF9sVkw0dUt0UnVLSGlSWkZpaVYtWndfeW43MnZwLXFyX3JYZmktZlFZ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T07:25:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Elite Space Stocks To Own In December 2026",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHZxMmduQzlYcHliZXJWWkstdVZ6YUQySWtZMy1QZ3dYcWlRLVIyX083Q2hValZieDdrZTlKajVkWEkwSnpyeDk4QnN1N1gzWW1mVGJXbUZtUkRpQnozNVhaMmVSbTRXU0JGOEdDWGJTUDd0Sl9FM1lPc2hMSDlFLXZlSkZwaFVWSUM4VDQtYVdrSlM4cjh5UFRJc1Q?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T07:15:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWQ3aDc3T3JlWTQwNDFzUjd2SG1jRHR5S0VORzBGb25qU0VmLWpWNzZmNmlMejF1ZjRiRl8zUHV3SUJub29fNEY3VS1lNGRkaGZveWdsNUlTMGdyMkV2Q2ktM0p0TkQzaXNjaTlOYmJ1VlVST2dHM0I5V0dhZFNud1VXV0FCMFEtZXVIaEpIVDg3LVNoeF9GcGxIYnRCZXNtRWc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T07:14:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Goodyear (GT) Stock Sees Fair Value Cut As Analysts Reset Expectations",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUoxQ0hFd1lOR2wyaFVvNnpld0UxQTg2R25zLUN1WVpvV056UzIzTTRqQTZ6UDBBSTcxdUZhREo1b1pxaFR4Ul85aHRxRkwtLUgyS3lrR21fbUJtbEp2RnBnMjZhNGs2ODJfMnFQeUlmbEViNVdfYWk4QVNBcThLLWMyWVhpazNqR1VfaHQzVnFRZFNsS25z?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T07:13:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CbWhDSkpSUGlnTUNHUHlsQmt4YkQ5TDVCRFNEX0t3dThqQzNOdEw4aVA4SE5mb01lXzZN?oc=5",
+   "source": "Stocktwits",
+   "published": "2026-12-05T06:47:11+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFdGeXNGVE9BVU1lMUFMMnpwZ3IyV3kydXB2SWVITjlpRkliT0U4RUJaaURJbmp6U1NSUURCajRZQlBBU0x2NXJIeEtpZmxDdHowM2thYVNmUjJrTDlYcF9tb1BydEs4Y2gwYXBzOEJLZnhKQjZQQVRUWTZFbzNSWkl6Zkp2OXVfNWp6cFhSek9WMTdL?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T06:31:00+00:00",
+   "snippet": ""
+  }
+ ]
+}
