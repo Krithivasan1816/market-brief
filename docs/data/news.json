@@ -1,249 +1,249 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-09T13:14:45.414524+00:00",
+ "date": "2026-12-10",
+ "updated": "2026-12-10T15:42:48.433559+00:00",
  "quotes": [
   {
    "name": "Nifty 50",
-   "price": 25963.35,
-   "change_pct": 1.23
+   "price": 25719.45,
+   "change_pct": 0.08
   },
   {
    "name": "Sensex",
-   "price": 84492.79,
-   "change_pct": 1.35
+   "price": 83968.29,
+   "change_pct": 0.2
   },
   {
    "name": "S&P 500",
-   "price": 7257.08,
-   "change_pct": -1.99
+   "price": 7160.87,
+   "change_pct": -3.31
   },
   {
    "name": "Nasdaq",
-   "price": 24026.1,
-   "change_pct": -3.12
+   "price": 23770.87,
+   "change_pct": -4.05
   },
   {
    "name": "USD/INR",
-   "price": 92.43,
-   "change_pct": -0.6
+   "price": 92.66,
+   "change_pct": 0.44
   },
   {
    "name": "Gold (USD)",
-   "price": 3795.4,
-   "change_pct": 0.32
+   "price": 3754.5,
+   "change_pct": -0.8
   }
  ],
  "india": [
   {
-   "title": "SAT directs Sebi to give Jane Street counterparty trade data in partial relief to firm",
-   "link": "https://www.livemint.com/market/jane-street-sebi-case-jane-street-sat-appeal-11796820211441.html",
-   "source": "Mint",
-   "published": "2026-12-09T13:00:39+00:00",
-   "snippet": "The tribunal allowed Jane Street’s appeal in part, ordering Sebi to share missing trade and order-log data and anonymised counterparty details, but denied its broader demand for access to documents from the ongoing inves..."
-  },
-  {
-   "title": "Gold price prediction: Why would MCX gold rate in India rally despite US Fed rate hike? Explained",
-   "link": "https://www.livemint.com/market/commodities/gold-price-prediction-why-would-mcx-gold-rate-in-india-rally-despite-us-fed-rate-hike-explained-11796815469155.html",
-   "source": "Mint",
-   "published": "2026-12-09T12:53:25+00:00",
-   "snippet": "Gold price prediction: According to experts, the market reaction depends on whether the Fed's decision and guidance are more hawkish or dovish than investors have anticipated.&nbsp;"
-  },
-  {
-   "title": "Eyeing overseas invtestment? These international mutual funds topped the 1-year performance charts",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/eyeing-overseas-invtestment-these-international-mutual-funds-topped-the-1-year-performance-charts/slideshow/136594180.cms",
+   "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
    "source": "Economic Times",
-   "published": "2026-12-09T12:46:10+00:00",
-   "snippet": "Six international mutual funds delivered one-year returns of 26% to nearly 38%, driven by exposure to US technology stocks, Taiwanese equities and global metal and energy companies.​"
+   "published": "2026-12-10T15:26:02+00:00",
+   "snippet": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone..."
   },
   {
-   "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5",
+   "title": "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
+   "link": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html",
+   "source": "Mint",
+   "published": "2026-12-10T15:21:02+00:00",
+   "snippet": "Sebi has proposed replacing the existing framework under the Credit Rating Agencies Regulations with a standalone regulatory regime for ESG rating providers"
+  },
+  {
+   "title": "Zee Entertainment shares in focus tom after Zee5's big Magnite deal: What investors should know; check stock returns",
+   "link": "https://www.livemint.com/market/stock-market-news/zee-entertainment-shares-in-focus-tom-after-zee5s-big-magnite-deal-what-investors-should-know-check-stock-returns-11796911526247.html",
+   "source": "Mint",
+   "published": "2026-12-10T14:35:27+00:00",
+   "snippet": "Shares of Zee Entertainment Enterprises (ZEEL) will remain in focus on Friday, December 11, after its digital streaming platform, ZEE5, announced a strategic partnership with Magnite"
+  },
+  {
+   "title": "Sensex, Nifty Tumble as US Fed Rate Hike Weighs on Markets",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVF9lUzRzZEZXd1Z3M1laUTRpNjAtMXRDNUtnbm1CUEREbEVobmdtQXdCa3BrYWZfaDFKek1UVzM5UWNwMGhLa1JjblBrN0lZWEV5dGRpOFd3MUxOQlV3U0R2TEVCeTc4LUF5Q25QdlV5X08yTG13QTBBWnpFc1JrVmdzY21GRGRBZHJQV094aS1Db0tJeHJEdjNFcEhrZ29zcnFJUURqZUlHU2F2anfSAbMBQVVfeXFMTWU1YlRha1RpdXB5X2RfWXpSYUZyM2UtWkpkODgza3lWSXBSNlhtclFyanZFcnVHbmY3Mzk3VGNVVW9lUDhZTlNSa2psVWVoUG9TV1JvRUdTMVk4TGdrR0ZoVDh1NUNkVDE5U09aSXZNeFZJT3R2VFVUZVJIWlZ2dkNKaG5mUmFjMDhWd0JtRENFdm5VWkpVb2xsaG1VMFlCLXRFM1dId05PczJla19XbzJad2c?oc=5",
+   "source": "Rediff MoneyWiz",
+   "published": "2026-12-10T14:12:06+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYXdFVGl1amtERWRETWJxUUhGbnFsX29fejBFbmVkcl9JV0dzb3RUOXR6dFh3enhyZ210amFuTVBndElEOV9XdjlQQVhvbGpsVXpSTVNaWjBTSjJaYnRDbnh0RFczemJlV0dtZWNjYXZSUVZGRHUyVjdISmtISmFfZUtaRmFlSjZvUFYtZFFzcElHRkRnYmt5WlIxSzFqVWxWLTgzRDZNSExsTF9VWDN2cVdqLWc2NkdxaERrODFSRDJIVVBQZVhMbnd6S2ZpLW9aa0o0UjNESHdnenRVdG1CWXYzeWE3U3ByU3ZSU1JsODbSAfgBQVVfeXFMUG1JbUJtSDh3OHF0UGUzRHEwYWhRUDUtWURfYjE1aVJUcTAwcEhjekViSWlZcVJMYnIySmZxSUZpYjJLZWRUb05jY3lDd2tKdDViMFdhMXhZcEl4UDJqVmtHQnFCdHRBeDM0T2wxM0NmZDRRSTNyQWRSc2RrdUhDSmdGTDQybUx6Wk1WdlVlT1lkRmNpZVc3U0VaNzBNT3d4R1NGREt4WGY3UG52Vk1FeXBnczMtazJpZU9tX1FQZTc0cEhraFp0QjlfVE9EbzEzRjNoSXRpNXJlbmQ2VldLWlJkWHdjdzVBNHFHN3NFMlhHeVRjN0c1Q0s?oc=5",
+   "source": "NDTV Profit",
+   "published": "2026-12-10T14:02:25+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Top-100 companies create ₹122 lakh crore wealth in 5 years: Motilal Oswal study",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWlrTXdPWWh3VHc2OGxsQmRMbkhlTV9abEwtTDc0SHdhcU1CcDc3VElrM21taHIzaFA0QWpJX2R2MnJWc3BUaFB5UnhUeHN3NG9nRUJOcFQ3bHlDdUYzdFdvRHJuc1pMTW1fcV9yVDE0WWl2aTBwLUNxbmgxb2FzU3VhcHJzSFlpZHlqWXRPYTAwX0ZQSTJwekhSRGVVV3E1cGRDQkhGa2xBYUQzTFlRaW1wckVJN0dBcUxxMVdtdU9XUERyeFJaNXRCSDFmTTdjVG41S2dDcGFUd9IB4AFBVV95cUxOU3hpNllhRkNQRnkwRzMtSkFLRURxczNCQV9rX2NpNENOZG9PUjJTVExIOXdsaERoVjg2aTVWWFpEVENsZVlCaFI1OUh4cm0yYXhtemZiQnhIcXdvNl9xUnI5UnhOcjVrckZ3OE05U1VPZS10NnFnbHhFYXptci1acURmMzlYLTVhbnRINW1NTXZvMDYxcmFlSmZOeHhCWFpMSEFDME9HclVlZWI1UFVfYmhJdDZfOHdKQm1HWHc3ZjAtOUstalNsdkQzZEpRZzBNY2pGekRvZTZRNjl2QVMzVA?oc=5",
+   "source": "BusinessLine",
+   "published": "2026-12-10T13:57:41+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders?",
+   "link": "https://www.livemint.com/market/stock-market-news/why-reliance-industries-shares-plunged-3-64-800-crore-wiped-out-in-a-day-what-s-next-for-ril-shareholders-11796908211121.html",
+   "source": "Mint",
+   "published": "2026-12-10T13:53:24+00:00",
+   "snippet": "Reliance Industries shares are witnessing selling pressure amid a combination of global macroeconomic concerns and company-specific factors."
+  },
+  {
+   "title": "US Markets Fall as Fed Raises Rates and Nvidia CEO Faces Congress",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlk1SWFiQlItcEItamRSZHZmaG5EYnA2ZmpwSW00Y3ZxZy11TW5ENEtjMFc5bFBkVm1vUzhxNE51ZGVsMFl1OUltbkVibjdHOTR3SThSWjQxMGZ5ZjZ5d0VOTG1fNUE5amR1THE4X2dOVXUtNTdKXzhEdi1xN3VITEd4MWFLU0pKaWZCemtZbXNKWEnSAZgBQVVfeXFMT2ZoekM5WUZNRzJmejFZMWc0RjUtelZQU3FJdm5IT1BKaHlMbVhxUlA1VU93eW1ELU9DRUx0S0J4Rm0zQWtINVVzS3NpdW9tYzRrMW5peWI5cmkxNGhxdEwwbVVNZTlRU3ZnTmVrZWJ2N2x1YkNNLWRuOVJqcjE3N2E3UHNIZVdKMzJ5SV9xTHhFSVc4TzVWRVk?oc=5",
+   "source": "Mathrubhumi English",
+   "published": "2026-12-10T13:49:32+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
+   "source": "Economic Times",
+   "published": "2026-12-10T13:34:35+00:00",
+   "snippet": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leaders..."
+  },
+  {
+   "title": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html",
+   "source": "Mint",
+   "published": "2026-12-10T13:28:31+00:00",
+   "snippet": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone..."
+  },
+  {
+   "title": "Dow plunges 850 pts, S&P falls 1% after Fed signals more aggressive stance on rates: Stock Market Live Update",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
+   "source": "Economic Times",
+   "published": "2026-12-10T13:19:09+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
+   "link": "https://www.business-standard.com/markets/news/it-selloff-reliance-decline-drag-nifty-nearly-1-lower-after-fed-rate-hike-126121001053_1.html",
+   "source": "Business Standard",
+   "published": "2026-12-10T13:10:24+00:00",
+   "snippet": "The benchmark Nifty 50 slipped 0.94 per cent to close at 25,719.45, while the BSE Sensex closed 0.8 per cent down at 83,839.77"
+  },
+  {
+   "title": "Fed’s hawkish stance rattles markets; Sensex sheds 673 points, Nifty IT tumbles 2%",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1h3QVVPcEk5V1hTWjhVbFNDVXZkOGVLcTJINElNM0p0RVRTSlJBcEFjZFllX3RtNlktUlVUM3gxdG42NV94R2pRU0xJaVlxVHRjN3ZfOExPc3pWMGVkRDFzZUdZNWYyNnB1Y3Z3NUc0WHpKQVVzM0NPOC01RGxtQWEzdS1JUHByNUVHaXNUTU1KZGdrNk1jdng5SFlVTEdxSVNnSjcxQ0ZOX2NXcWNaWGQ3cmJaMkN2UmxBLWxQLUdVQ0tkMUhibUh3c3ozV1JINm94RHBCUdIB3gFBVV95cUxQRnhtbUkwUXBENThaY0k2ZUFjTWpFOGFnNG5SdWdWejliUUE2aWRlY1lMdW5tcHRqUUFLWmtkMkdZRW0tUHk2bUZQM0U1bWw0MjBXV0sxcGpRSWhFNnVFZ0t2c2xpVEt5Q0RsR2pVa1VkTzRxR0dGamlBUFB1QTdIaVlEdGFZaTlwSlR3NDZWZGtWQlhPeS1faDFrSHBKMG1PdDIzZ2Jjd3JQM0xwNFB3VU5UZktYUnRlT1ByUWZkY2pSNUdFcWs5OUxjR1VILUhYVjZrdHFRRWltbk8zM3c?oc=5",
    "source": "The Hindu",
-   "published": "2026-12-09T12:39:27+00:00",
+   "published": "2026-12-10T12:58:25+00:00",
    "snippet": ""
   },
   {
-   "title": "Sensex rises 105 points, Nifty extends gains for fourth straight session",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0NHMThwVVZKdktGa2xrVUs5U1BrMUFnZFRfclNnWjM4VnN0Zm5NaGlacVYxdVc2WXpxb2JUX0ViekdaaTVDNVRmeTRDNXVpM0xkRG5oTDlkRmtQWmE1cjZqa3VpNEpLcGRVa2ZXM2Y0NDJtYm9YV0x6dnVRd2ZiVEQ5cWthZjYwYVlQZFV4bjZUb3VCMm82Z2tYdklIcTRoeUJ2T3I0TVXSAbYBQVVfeXFMTUc5RXQtdWNqVXNsdnJJbEEzRG8zd0pFUFhmWWdGMDluYWJRMHQxalVUWnNOQWhKM0hSdEdtb1FrWjd3eHdLNUFPNWtRUWhpeGgwT2NhSmN2WTBYNG10LWd3aXN6WGVpUlg1VmprS1QtaXEwbVdrNTd6dElRaEpTUkNmQUt5VE4yTGZfZ1BPVWJnRGdUSzl5aTZQRVpsMklBczRRSUNvTzlFR0pPd1RLWGppWlJ6QXc?oc=5",
-   "source": "The Pioneer",
-   "published": "2026-12-09T12:17:14+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Gold, silver prices in focus as Fed announces policy today; two possible outcomes and their impact decoded",
-   "link": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-in-focus-as-fed-announces-policy-today-two-possible-outcomes-and-their-impact-decoded-11796817540478.html",
+   "title": "Stock market outlook: Nifty's next big target is 29,000! Know why Kotak Neo's Shrikant Chouhan sees 15% returns in 2027",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-niftys-next-big-target-is-29-000-know-why-kotak-neos-shrikant-chouhan-sees-15-returns-in-2027-11796905646907.html",
    "source": "Mint",
-   "published": "2026-12-09T12:16:23+00:00",
-   "snippet": "Gold and silver were little changed as investors awaited the Federal Reserve’s final rate decision of the year. Persistent inflation has strengthened expectations for further hikes, which could pressure bullion by boosti..."
+   "published": "2026-12-10T12:52:58+00:00",
+   "snippet": "Chouhan noted that the market had already rebounded 14-15% from its lows of around 22,000 to nearly 26,000. He said the current earnings outlook and valuations were relatively comfortable, with the Nifty trading at appro..."
   },
   {
-   "title": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
-   "source": "Economic Times",
-   "published": "2026-12-09T12:13:34+00:00",
-   "snippet": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally."
-  },
-  {
-   "title": "Sensex ends 105.51 points higher amid volatility",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTnJzcHkyVVVwQkl5QUtSTUwtVEJRaE9KdHRLNVFDblQ3bVh1THA1a1I0YWRjUmk4MHdwYnhIbC1MckpFTU5JY0V6SXpYMWQ4SGVXS0w0RjZic3RWOTNQXzlyQTdIbnI0MTJnRFo5aXloWVFQMVdQQXRVWTZNMWF0Ujd3V01RNE8xcXp5OEJfU2pYLTNuY2NkTWMyY1l5RGVSV3cwRDVQMnBvdVBUZmoxM0lLYkl5aW9MSktZNmtGb0ZETllYOWJQNFlhb3Y?oc=5",
-   "source": "Rediff.com",
-   "published": "2026-12-09T12:04:47+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Gold price holds above $3,738 despite $1.6 billion ETF outflows as markets await Fed's rate decision today",
-   "link": "https://www.livemint.com/market/commodities/gold-price-holds-above-3-738-despite-1-6-billion-etf-outflows-as-markets-await-feds-rate-decision-today-11796815824533.html",
-   "source": "Mint",
-   "published": "2026-12-09T12:04:37+00:00",
-   "snippet": "Gold held above $3,738 even as global ETFs saw $1.6 billion in outflows in November. Here's what could move gold and silver prices next."
-  },
-  {
-   "title": "Sensex, Nifty Close Marginally Higher as Investors Await Fed Decision – Wednesday Closing Report",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGpyU2FTN0RJazNtSHpDZ3VoU3NrRXdZUEZZbWU1MXZfT3g5bGtmQUxfZXN6VnU4RXgtWjdJS2VfeXdma2hOSHZRX0t1a0NxT3ltMUFGOFR0akRBbHVkdVN2dGo3SjdIRkJoc2ZGQ1JzSlhNMVdJR1NucXo3aVo2S1FkeGlFMjl2TFdtdkVka3QteFRXYnB4ZURmQjRWZWtfNWpjMU9HWkhnNEZuTmczdDFEZW50cDRoaTFJVC13ZG84eDc0dzRaR3gyUE9Bazd2bkZr?oc=5",
-   "source": "Moneylife",
-   "published": "2026-12-09T11:53:36+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
-   "link": "https://www.livemint.com/market/commodities/how-us-fed-rate-hike-decision-may-impact-silver-prices-in-india-4-scenarios-decoded-by-experts-explained-11796812451884.html",
-   "source": "Mint",
-   "published": "2026-12-09T11:51:26+00:00",
-   "snippet": "Fed rate hike decision impact on silver prices: Analysts said that higher US interest rates hurt silver twice: it pays no interest, and as an industrial metal, its demand tends to slow when borrowing costs rise."
-  },
-  {
-   "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 09, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcFJZNFZSZDl1MGZoMjRmWFJ1VUoxSGFsQnYzMEV0aTduVFJTZFluMS1qWFBTMWFWeFd0d1hkLWR4eVhDLVFnX29MUGpIR0dPWFQ0R3BNOU5WZk5Xb1VKY0VURmhHM2VBNl9JbnZNUjdDdkJwNW0ySXVWSXcycXYzbXpBXzlGOGQ3NEFVVzJPUE4zak03Mzc3NTkxT25aWkI4M01Hb3k4aXA2alBOQnI3dE5XSTZfQmVGS2hVeVYyZGVKUTQ?oc=5",
-   "source": "Liquide Blog",
-   "published": "2026-12-09T11:24:33+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Investors pile into Adani’s latest retail bond sale on first day",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
-   "source": "Economic Times",
-   "published": "2026-12-09T11:23:58+00:00",
-   "snippet": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank depo..."
-  },
-  {
-   "title": "Eternal becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto; shares hit 52-week high | Buy, sell or hold?",
-   "link": "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
-   "source": "Mint",
-   "published": "2026-12-09T11:19:10+00:00",
-   "snippet": "Eternal stock opened at ₹382 apiece on NSE on Wednesday, as compared to the previous close of ₹379.40 on Tuesday, and touched an intraday high of ₹405.65."
-  },
-  {
-   "title": "News | Nifty, Sensex Edge Higher; Moody’s Forecasts 7% GDP Growth, Flags Household Debt",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzJ2Y0hVdUJILXFEVXJzczYtQWdZU2IzRFhUUkExZTZFOWVoMkhCYVppQndDWldVM0o4VUtEUkFBNndKMF93elVxZ3BucFB4Tlhia1R5T1h4emRnYmxnUERGd3doVkZxOEZBclNiVDBUZ3NGcGpiV3JjeV9tWFpBVnVneVhWUTZubmx4QVNzZThBdFBrc24wVnE5VmtlWFZjZmJHdWg1TzU1Si04Zy1FQnQtc08tTVpCTnVuTk5kTG5BZV9r?oc=5",
-   "source": "Kalkine India",
-   "published": "2026-12-09T11:19:05+00:00",
-   "snippet": ""
+   "title": "Sebi proposes easing ESG rating norms, allowing entry of global players",
+   "link": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html",
+   "source": "Business Standard",
+   "published": "2026-12-10T12:33:25+00:00",
+   "snippet": "Sebi has proposed a single-category framework for ESG rating providers, lower net worth requirements and greater flexibility in business models to ease entry barriers"
   }
  ],
  "usa": [
   {
-   "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnRKbVU4RUtMUW1QdjMwYWRTZFVtbVRqc1dhd2pfUmVncDRHWDVZb0k5NEQ2cWtMdkMtMjlHb3RXV04zSm5FNkN5eXBYQjRSUXVDTVJ6NXAxbE8xc0ZULVpwdk11QzJNNEdqTThuYVdTNXM1QmQwU3VlY0Q5eUoybHVwMU1XRGZxOUE?oc=5",
-   "source": "Investor's Business Daily",
-   "published": "2026-12-09T13:04:00+00:00",
+   "title": "Berkeley Group: What We Think of the Stock After Earnings",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeXZBZU5XTzdBS3hZcXhFM3RZc0EwMGVaN2FqWmRkS2FrNzJCOGFORFQyQWc2eURKeWstSWZuVWFJVUd6Vk5iZmRoWk1ZUlhRalYxcjZsVmtCZTNobXBReGMxVldnOTZfQThpOVJ1enlqYnJSNktQT2JFVW00TEVCT1BkRTdzQ3FjUmlHaHdTQVVqLTRubi1QSg?oc=5",
+   "source": "Morningstar",
+   "published": "2026-12-10T15:37:16+00:00",
    "snippet": ""
   },
   {
-   "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5",
-   "source": "Investor's Business Daily",
-   "published": "2026-12-09T13:01:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
-   "link": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
+   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "published": "2026-12-09T13:00:00+00:00",
-   "snippet": "FCC chairman to discuss agency’s new national security mandate today."
+   "published": "2026-12-10T15:23:00+00:00",
+   "snippet": "Nscale announced it would be delaying construction of a major data center in West Virginia."
   },
   {
-   "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
-   "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T12:57:00+00:00",
-   "snippet": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks."
-  },
-  {
-   "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
-   "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T12:56:00+00:00",
-   "snippet": "The Dutch government has pushed against Washington for its MATCH Act, which pushes allies to align their export controls with the U.S."
-  },
-  {
-   "title": "Vanguard Research Says: These 3 Risks Are the Biggest Threats to AI Stocks. Here's 1 Way to Protect Your Money.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMk00czdId2dwNF90dFpmaG9sdjVwb2tjNEFIbHkyVnBMTjVtb0VRcFVJOXlLYlJMZG1paDktRUE3eDZiV0toWmcwQmU5RFlDWnUzR3NybGFmT3llbTZNZ1N6eERiZHRSTDhLY1hiREEybVF2LW5DaUViR0N3Um4zTllsU2VIcWxYTERHR2loQmltUzJ3QWdCYXpjclJRUVNaZTAxaTdZQ1dXeVBKbE9JZVVZWlRJVHNpVW9HZGhDMFRLMGZpRWRfWERScmlDaUpQOHUtLW1EYjhLOElEODdqZTQ3b2UxZw?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-09T12:52:01+00:00",
+   "title": "NYSE adds another piece to its blockchain stock market as race with Nasdaq heats up",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXN3S1h3ZHdaWGs1Y1h3SzhJZDladnl4RXlXQ29OX2NsWVp4aUJzbzk0S1M0R3cyR1hBaS1UbWNwYzBUNzJ0WmRYdy0zd1ZQdDIxV0x0RXE5ZWwxNloyM0Y1aHMtaXJGblZJM2xnUmNXbGU5M2ZMU24wdkh2b1dtTUdwVEVGaFNFR2RaZTVhTk5tQXYxNE5sbG5HWGl1cmVLVHpPMkVtTGZmMlJwaVFkVGRORXdSLWhTbkZhRTVmYk41c0U?oc=5",
+   "source": "CoinDesk",
+   "published": "2026-12-10T15:20:32+00:00",
    "snippet": ""
   },
   {
-   "title": "Fed, Nvidia, Micron? The Stock Market Is Primed for a Festive Twist.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZTY3eDFIS0U0NkE4U2UwQmQyZjZWMklycnFCU0FfOUxMZWd1RUpidDhmME1BcVh5NThhYkhYSFJCY3NkQ0JIVC1WejJLeVJFLUR0ZGtUbXdlQjUxZmFCcDFSV3V1NnpFbGFlMkdaNEd6UVFObG5YNTk5eUxYT0RicQ?oc=5",
-   "source": "Barron's",
-   "published": "2026-12-09T12:44:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejVDa0NtNnkxbmpxOUNNeWhyYVFFZzJ6Z1kxakhibVA2SjkwYUd0bzUybTRnRTU3UFZxQURSbWVvZ0huVW9TRVdGOFQ3ZDJNeFItbzhfM29jNzdTY2xmQkk1YmtFZFFvbXhpa3ZKalJsVVIzSkxPUjluRF84OGgySE1FY3N4Vy05ZG9aU3ZlVEZ0aC1URWc5NkYzbUVtUQ?oc=5",
+   "title": "Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFJPSjZJc3hwV3hZQzY2SE10c2VsaUNNLWpST2NmRW45MDVXWlVKWDEtRURaazhfZUlvOUoyNVVWVHg1MWQ1OE5pN3BlRkNiekVvNUlHZldSMC15S2xIVFZqaGlpaEdHNWxIX0oyWm5vNVkxdkxMQTgyMTNqZ1hPM29qSDVYdkFycmZUbFR1bXhDNHpzclNJdnpR?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-09T12:40:02+00:00",
+   "published": "2026-12-10T15:14:00+00:00",
    "snippet": ""
   },
   {
-   "title": "Warren Buffett's Final Stock Market Warning Is Worth Rereading Right Now",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3lkbUlGTFFweGYwblpNRmlWWmZSemRCYzhoY2VZSUF0SHYxNmZyS181NDdFZVJSWTROMUVENmFLSlBEcjlyaEN2RHUzUW1pMWsxUEJxRVkzSWthNkJTMzFhQzNVVGJVVnRLdlFxN282eUd1VVBmaERIMUh6Tlk2TGV0ZmJrODM2akJRQUE4SklLMHJPb0ZRR0RMZVZySzNuNEVJZERORGlabWNiZXdUcFZJYw?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-09T12:40:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2JET1lrUEVmU3lGUHZ2VVpzbXRIeFdRWDRoVnhXWERNSEI0d1dVbWJVczIzQW9BQzRUX1dscGFKUVplY0NXaXVQYll4ZlNIcnMtcVRNYUFHNHZCcktabDExd1VPR1hzU1pSM2RNOVE0czFRTGNnZURsRVhyYzRCUXU2eXA?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-09T12:40:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJGVDVCNjV6WFQzS1ZnYkZJcVZvaTdoZ0RFZjcyMlkwanctWkk4cnIyR05TSEcwRkdwUXpuVXowUmZFemVzQW5DVHNSVHVEZzkwX21vQzBmczJaSHJWMFlBWVVSSndpekFWTkxDYjNUWG40ZzJjWlFIOEcyUHhuVmNoMHV0WWxzSENDcTFCLU1MUU1NUkw0MEcxU2M?oc=5",
+   "title": "History Says Investors Who Stayed the Course Through Every Correction Have Always Ended Up Better Off",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVV3YkMwM2FuaDZuRlY1Y0pidGtuMC1PcWlydXZibVlSMWI0eUhzQlRLR3pXS3lnd2p5Vm9zbHNoeVV6OVpsZVVTQ200Rl9PNV9wdDAwVjlNZDNwTVBwMm1paW1tenJBTUc0SFNCMzJnM0I2WG5OMnp4ZlJfV2ZqVmZhXzIwUnhPZjZyMnNnNFpoTTNfS2Rjb2pPeF9RMWF3THVv?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-09T12:38:00+00:00",
+   "published": "2026-12-10T15:05:02+00:00",
    "snippet": ""
   },
   {
-   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T12:28:00+00:00",
-   "snippet": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows"
+   "title": "Prediction: These Will Be Micron's and Sandisk's Stock Prices by the End of 2027 (Hint: Only 1 Is a Buy)",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekpyTFdZTUpfRnJOTk1ITFJNSExPNWVxcVBrdTRtNjBib3dFbUNJTGpEYVRxVXNENTlFWlFxalBXWDBCV04ySG56dnkwektWZTY3ZlQ2dWtuVWNLNEdkNXJQTWVNcmlWdVFnRFdSVm8xTWdad01nb3RVZ0k3dm1fUFE5R2lfZFFob2VCQWgzSHVPMkcxNFlTdVFmRWVaVFdMaXVDSGc4azg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-10T15:05:02+00:00",
+   "snippet": ""
   },
   {
-   "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T12:27:00+00:00",
-   "snippet": "Plus, why Michael Burry is betting against two cybersecurity winners and what it could cost to pay off a $300,000 mortgage with an inherited IRA."
+   "title": "Here Are My Top 10 Stocks for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0VuUDZSZnJrVFpnVlUtRnFROEhNNnE1QmNVVWU3aThZMDRFY3l2SmdwT2ZUQUdMbnViMHkzQWZScmNFMHVzamhHTEM4V0Jra29oR0NadXloTXAyejFrbmFwdWdpRFVDMnlxSjVvMlBfbVlpM1VRVmxsalVOamV4NUdYc04zeEhpOHlF?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-10T15:05:02+00:00",
+   "snippet": ""
   },
   {
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
    "source": "CNBC",
-   "published": "2026-12-09T12:26:13+00:00",
-   "snippet": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable."
+   "published": "2026-12-10T15:04:52+00:00",
+   "snippet": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
   },
   {
-   "title": "Will the AI Bubble Burst in 2027? Prediction Markets Say the Odds Are Higher Than You Probably Think.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemJsYlFsZW1mOThhRU81YmQ0czQzYU4zREhpdVZKTHR4Zm1tck5aQXU1eldXdmNWdVhxdHNuRGJYaVBLc1lNdTNWcURjS2J0QVFId0dsb1J2NUNmbnE0QXhnLWYxeVpfODlQbDNkNHVSekZNWkNpZ3lEc183YXgyR3VvWVM4R0VBSXpONTN4eklLbHlrV2JwNDlmdV9vNnExZDFNZHh6bkRtRjVSYlJ5N0hhQzRpdw?oc=5",
+   "title": "Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts",
+   "link": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T15:00:00+00:00",
+   "snippet": "What’s causing the months-long holdups, and what’s in store for the future"
+  },
+  {
+   "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-10T14:58:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Most of Wall Street falls, but gains for Broadcom and other AI stocks keep the losses in check",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMGktMnotR210X3p2Y2J0OWxsbmI2Mm9LenNxSE1HLXdBcXFTazcwSUJlWHBNLWJZQTBLcGI5WXBhYTNObjZtLWxhRmVmTGc3NXFKcHFKajFwOUJSdTduMUpYUHlSblc5MHpqVERzVy1JbHF3Sl9sVjRHRkxMcHVXZkEyWWF0aU5JRkNFMktPbDNVZmxoYV80dllxWWhFNmZXMXhJbGp5THJBMk4xRVNIcjlIaHAwU09UME1jNUN6b2lRTmhMdDlHdi1NeTRsSS1oQnBRLWduVW56ZVNzWHFIbzVhNTZ3T0V0encwdjB2SGFzRy10YWQ3Slc0VnpxaUNXY1p5RzRwTmM?oc=5",
+   "source": "LancasterOnline",
+   "published": "2026-12-10T14:48:42+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-10T14:37:36+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmxCSFdLWDZtTGxrZzNYV1YySi1rUU1Ud3Z0dUw5S3plRGZ0U29BYURiYUhBVjhRczNxdXNPa0NNaDN4UGNwVTNpdlhPOWJhMUtCRHEtZEwwa2ZnSmFua2NzakhuREhOdnZBTi1QYXRfMGNtQ0w2RXZld2xjQVlENDZ4WWp5U2JVYjlTVS1vakJPMEx6dTVWVENpNF9HQURpNUJ4aXFn?oc=5",
    "source": "Nasdaq",
-   "published": "2026-12-09T12:26:00+00:00",
+   "published": "2026-12-10T14:36:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnI1QUtGekd0WEtMOWVTSWs1ZnR6QVF4NnNNRF9KRFNodURqeVd5NFBTLW9CeXFoS3NRcGRpcDk4Y2JYNWpya0w1UThaT1EzbmpSRlZGMFhBX2RuSnh5MGhqdEVRRWJIUUlNMUxJY1VVMkhGNTdZV3hqbVdJaU5OZkRlNUdnZWRfNXpJMS1lYVRRMmNfNlE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-10T14:21:01+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Microsoft Stock Could Be Poised for a Strong Comeback in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGQwQ2ItM0FmVTFYUzBYQ05pN3p4emJRdlA2c1VSUC13XzhDT3duSWQwekZMalROVmdDeWVMNU5iYTNHVFhIc3hPemRrZTVTNjVoU2dobzlZdzhVTVpLbWJQeThXM2xYUUdwdkktb3R5ODV3OHFyWWc1YWN3TV9GZ2p0Q3dhUUdsY3c4Zi1YZFcxNEtjc01tMHRmVm5ha1FJTFE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-10T14:17:28+00:00",
    "snippet": ""
   }
  ]
