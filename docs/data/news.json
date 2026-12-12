@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "updated": "2026-12-11T16:52:10.786995+00:00",
+ "date": "2026-12-12",
+ "updated": "2026-12-12T15:51:48.652518+00:00",
  "quotes": [
   {
    "name": "Nifty 50",
@@ -9,241 +9,241 @@
   },
   {
    "name": "Sensex",
-   "price": 84623.56,
-   "change_pct": 0.17
+   "price": 84605.19,
+   "change_pct": 0.15
   },
   {
    "name": "S&P 500",
-   "price": 7100.66,
-   "change_pct": -2.69
+   "price": 7066.17,
+   "change_pct": -3.16
   },
   {
    "name": "Nasdaq",
-   "price": 23597.32,
-   "change_pct": -2.44
+   "price": 23587.96,
+   "change_pct": -2.48
   },
   {
    "name": "USD/INR",
-   "price": 92.32,
-   "change_pct": -0.7
+   "price": 92.42,
+   "change_pct": -0.59
   },
   {
    "name": "Gold (USD)",
-   "price": 3734.7,
-   "change_pct": -1.32
+   "price": 3743.7,
+   "change_pct": -1.09
   }
  ],
  "india": [
   {
-   "title": "Top10@10: D-Street stages sharp recovery, crude falls below $85, SpiceJet challenges BSE suspension",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3NBeTlkTnlKc2xEXzM3SUZRczQwUjFlRVltXzY1aGRFVDZiV2E5YURXWTNuU0I2ZTZ0NXhRVi1pcjJ2NzN4YXhGOHEzUzVkSXhnTHh0amZwT2dhbUt5VzRab1liX0dmYW9ZWVZUa2xxWjdEd2lUUDJBZmt0OGRubkxiN2JidXZCbGp1bkZyYVo3RktUOWZiX2tBT0o?oc=5",
-   "source": "LinkedIn",
-   "published": "2026-12-11T16:30:03+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Indian Stock Market Weekly Round-up (December 7-11, 2026)",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXNtU2NrdzMzRVV5NGozX0lPZjVTT2ZHbjMyMXJIdENuQ3hIYUUzRHdoSEZFR3UzQmlnR2xRN3NnUGVTekJsOWRaWVhnQ3JSVnBGMDV0N2lVQk9JQWllZXdzVHJlcGhsbTZtVzFsNWdraWhMUnpOSl9CUVdxVzlGcm4wdDUyNi1vZ0E?oc=5",
-   "source": "The Indian Awaaz",
-   "published": "2026-12-11T16:22:49+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Sensex Surges 765 Points, Nifty Tops 25,900 as Auto and Banking Stocks Rally",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzZOWG4wM01qal9DckxkWUNXa01TTDJjcktCbFRJQlBJaE01eVJRbjVlLTMwQTZRSk5UakJLZmotRUhoUFFTZ2tjdi1jQWdkZGdXUlF1WmlMYjZxRUZqYnFkT09TTnp0VE9BdktKYkNod2xudkNFMXhLMWF3MzJibnltQklBaDU5ZG5IZndfeVRzQm1fYUx0c3RRRHlPRHBrVkdfSXpR?oc=5",
-   "source": "INDIA New England News",
-   "published": "2026-12-11T16:13:21+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
-   "link": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
+   "title": "Motilal Oswal sees 56% upside on this technical textile stock- up 13% from its IPO price - Do you own? Check target",
+   "link": "https://www.livemint.com/market/stock-market-news/motilal-oswal-sees-56-upside-on-this-technical-textile-stock-up-13-from-its-ipo-price-do-you-own-check-target-11797086403311.html",
    "source": "Mint",
-   "published": "2026-12-11T15:41:02+00:00",
-   "snippet": "Indian Railway Finance Corporation became the first railway PSU and the 15th central public sector enterprise to receive Maharatna status. The company said it advanced from Miniratna-I to Maharatna in 21 months, the fast..."
+   "published": "2026-12-12T14:43:25+00:00",
+   "snippet": "Lohia Corp shares fell 1.42% on Friday to ₹480.95, but gained 9.56% over two weeks. Motilal Oswal initiated coverage with a Buy rating , citing expected revenue, EBITDA and profit growth, strong cash flows and returns."
   },
   {
-   "title": "Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVYxSjdOQXp1emExTElQQlR3eHRXUE4wTFM1Y0lxM3N0dGc1X1dnazNXeVhDaGRmeGtVdWlHaWdrN0s0ZnpCcWNINzA4SkFEVmN1SXdMUXRTWC1aWHpKdTQtX3FOcWdnblZNNEdHdjFnUU1UUHRfQ3NGOWNkaXFILXRMSkVWU2lKWURlTG5pLVZ4SWlrTW56UWg0VGZtb2daY2hOUWFndkVRT1NqN3RUTHl2cXFlUzNRVllZckJhZ05wN3cyY0stMGJ1NjJHS0F6VHpPTkJQMW9tX19tOU5MbDhoWXZXSDRRYkHSAfABQVVfeXFMTU5vNnJmX3RBemNEc1ppdU5LZmlLbG9HNl9pRVFNQmZKZjlIb21oa3lEeC13VlN1Tkw5SUNJMU1taWIzWEVOdHk3Y3ByUG53Q1I3bTFCZTRTamJVX1pON2F4c0k1cUdUMXJGZjBfUEZ3dDk3VXVYdTdNRWxPMEhUNE9UeFlJLWs5QXhXamU5cmlzdEZyMUNjeVJGQUpMZGlEaEFPS0U3amhWZUR5dUV1UndFTjFLQkxBZ0plM0pHU1drVjdNMFhieHQzUGh4U216amc4NGdKNUJmY2w2dGRReFUyX3JaRlZlVUNvcFl5LUFQ?oc=5",
-   "source": "BusinessLine",
-   "published": "2026-12-11T15:34:24+00:00",
+   "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+   "link": "https://www.livemint.com/market/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out-11797086258646.html",
+   "source": "Mint",
+   "published": "2026-12-12T14:37:38+00:00",
+   "snippet": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend."
+  },
+  {
+   "title": "Sensex, Nifty End Marginally Higher As Investors Await Fed Policy Decision",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjFoeDhsQjlqSU1vV3E4bFlSalhoVWJvLThWRnF3c2NBZ1doTXpETGhvc0FRQnZ0S0YwMlVyMkdHcFpKSVhodnNDOHc5OW5TWi1tS2l1SEFzcE4zSXAtRkxtNjAxZDNBS1Q1SThpSXJjd183dWwtTkJYNXU1VDJvVXctN3hPTnNlSFRlbXZBSUR1WXN6MmVkUzVzY0tCN1RTLXRTSEN1aUxvZlVqWkNnWlFrN3JVeDlv?oc=5",
+   "source": "BW Businessworld",
+   "published": "2026-12-12T14:24:06+00:00",
    "snippet": ""
   },
   {
-   "title": "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
-   "link": "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html",
-   "source": "Business Standard",
-   "published": "2026-12-11T15:19:55+00:00",
-   "snippet": "Major US equity indices have surrendered much of their gains for the year so far, even as Indian markets have staged a recovery from their March lows following the start of West Asia war"
-  },
-  {
-   "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
-   "link": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
+   "title": "CMR Green Technologies share price down 20% in six months - Choice sees 39% upside potential - Check target, rationale",
+   "link": "https://www.livemint.com/market/stock-market-news/cmr-green-technologies-share-price-down-20-in-six-months-choice-sees-39-upside-potential-check-target-rationale-11797074204088.html",
    "source": "Mint",
-   "published": "2026-12-11T15:09:56+00:00",
-   "snippet": "The benchmark has closed above 26000 only once since early Jan as the level has been a technical and psychological hurdle for more than two years and will take time to be decisively breached , say experts&nbsp;"
+   "published": "2026-12-12T13:51:50+00:00",
+   "snippet": "Choice Equity Broking initiated coverage of CMR Green Technologies with a Buy rating and a ₹270 target, implying 39.6% upside potential"
   },
   {
-   "title": "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns — Indo-MIM, Accretion Nutraveda to Devson Catalyst",
-   "link": "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
-   "source": "Mint",
-   "published": "2026-12-11T15:09:52+00:00",
-   "snippet": "India’s IPO market stayed active in 2026, with 248 BSE listings so far. Several stocks delivered strong gains from their issue prices, led by Vans Electroengineerings at nearly 465%. Of the mainboard IPOs, 187 stocks tra..."
-  },
-  {
-   "title": "Markets Defy Global Gloom: Sensex Surges 765 Pts as Falling Crude, Stronger Rupee Spark Late Rally",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjZfVUtGMzd0ZzMtZTdiaGtWVjZWYUZzcFhrcXRONU5vNldwQUthSWRaRHptNUVJYnpNYzJiSzN3LVNGR0RxSkFYMHlpT0VzT1IzTXBWX2lYaGJObVUzRndKaUhnNHJQa1paV1c5WWVWVXRKOGJaRHlQRDk1NG9tNWRPamE1TUNrRE5hb3NJYmNJVTBMUkkwUGxlTVpTTU9SYjhXbVp4VnMtYUJMVnlkSjUyXzZTcjJvUmVtVHhmRjJoZw?oc=5",
-   "source": "The Indian Awaaz",
-   "published": "2026-12-11T15:07:10+00:00",
+   "title": "Share Market News: Nifty 50 Outlook & Prediction",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVER3OWJfZTZVZkFWamZoRzFuMWRvX2lOanJBODdqZUhMLWtKX0pvWG5Yc3M2Tlh4UERoRVBfemJfenhsYlJmTXhQbEEtbzAwS2kyd2Qxa1IyMVJEN2FpM3VVWVFQRmxHR29uYm11WHZqUi1CWm55ek84NmhuY2Q0SzlRQ1BOWlo3b0FRdk96Mk9WcWNMT09YU25n?oc=5",
+   "source": "Liquide Blog",
+   "published": "2026-12-12T13:22:39+00:00",
    "snippet": ""
   },
   {
-   "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
-   "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
-   "source": "Mint",
-   "published": "2026-12-11T14:54:03+00:00",
-   "snippet": "Nifty prediction for Monday, next week, December 14: Nifty currently holds above 20-DMA. Analysts said that Nifty has faced rejection from the resistance zone of 26,070–26,100 multiple times. Nifty may remain in a consol..."
-  },
-  {
-   "title": "US Stock Market Today: Wall Street In Green As Dow, Nasdaq Rise On AI Trade Recovery",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVQ4bXp3ZmJvbVBEUWVFVThSZXFJUWIzaGtQYmtkSHhFWUxQZlFlOUZiM1FhQ0loTlYydjZzYWZ5ZjlPRzRtZ1l3U1MtYWFGT0lMRlNHT0J0N0dsdS1PamxBeWRGc3kwdkhNSEFqa2NSVzV0MEM1dHFtS3hnM3dlenhQUldGTWFtNGRqZllWM2d2eTQycXBQVVYwTUFzajkxOXRXQ28wamVoZF9uRnJRdlMyV2pWTFcycy1sMHlHMXN4ZUNS0gHMAUFVX3lxTE1RLW1DZ1kwVVNQN3V4YlJtZ0hEZGY1U09QRnQ0TmczX1JpUGllYmlmYjZya09hNnpfZjN5dVA0bkxZMkpGZVRiWXNKbWw1NXR6WlVXeWZhYzgxWUpMYnhxeGptUEoyNVBySF9ieDlKUHhFUFRDdk1qQjYtb2V0a2lGX3djWUV5bk9vXzljeHhvUnBraHEwSm00U3hGellDdjVaWEZzQmlweXY5SWZ3M2ZRQVNVcmRKWmlGeGtOM1NPNU5sMXBXa0dVaFFDZw?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-11T14:42:38+00:00",
+   "title": "Equity Markets Expected To Stay Range Bound As Nifty Eyes Resistance",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWGNuUWI0Q19YYWozZFk4X0Y4WkZjdkhfdHpvSFIyMFNLdVpHdUJpcHBjWnRKbDlJd3dQZjRrSWg1d240djNBeDBma3BWSmktRkFrTU0xU0hKRWtIRG5pQ01LaUphX3c2Zy1kNFFTNHBPVWZHQnhObmZXX1VvVmxYa0hTcXo2bS1nTW9ONTlnREFGSHJkZC1zUmduVTB0Wm01TTgtU3M1ZjFKRF9MZFlUTFpqWU9leExGYUhYUFM0LWFYaEdldXdzRFZR0gHPAUFVX3lxTE1wRjVlbWt5WHNMeWNMNEpkRHp6TDFhZ3BhN1RZX2xRMmZ1MG1vdjlvRVpHYmF2ZnZKNkJDY1NtNFBZWXA3UzJYN1ZMSmU4VVZfbVg2aVA1dUUxMHBjWndqRmttS3BIcVdZZTR3UTJHNlhzeDFvZlZhNHhMNDhmejFRSzlTUUVIMW9LaVJ2S3hudkJaeE5yYWtURmZ5dk5yRjNMaUR0VURobDZ4MEpnaldfR1BqRGh5TTB0ZEVuYkZuUFhaWE5WQXdHckktSXJpQQ?oc=5",
+   "source": "Asianet Newsable",
+   "published": "2026-12-12T13:00:03+00:00",
    "snippet": ""
   },
   {
-   "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+   "title": "OYO IPO: Siddharth Malhotra to Ashish Kacholia - Check star-studded investor club backing Ritesh Agarwal-led PRISM",
+   "link": "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html",
+   "source": "Mint",
+   "published": "2026-12-12T12:20:49+00:00",
+   "snippet": "PRISM, OYO’s parent company, opened its ₹3,350 crore IPO on December 11. The offer was subscribed 0.44 times on day one, with retail investors subscribing 52% of their allotted portion. The issue closes December 15, with..."
+  },
+  {
+   "title": "How did gold, Sensex and crypto perform over past 1 year?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2V5OEVUNzVWYkVoTnhHY2VFM1RqUVhacnJGeXZQRF9hRXBiaW12WllrNEdOcVNhU1lzRXJZN0dHMmxPZkpUbmtuVWx2eFN5MFlzMFp5VVFOZ3lhbWNZS05qcHROd0ZzdGVSTkxQbV9LRDZYODRfWTRVYVVvOTlPdHlnWmhNUzNFWmRhRlU0MlQ0TGRCM09NZXlhcmtyYTZ2d3c?oc=5",
+   "source": "Inshorts",
+   "published": "2026-12-12T12:20:48+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Titan Company to raise Rs 2,500 crore through NCDs",
+   "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
    "source": "Economic Times",
-   "published": "2026-12-11T14:42:25+00:00",
-   "snippet": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities."
+   "published": "2026-12-12T12:13:14+00:00",
+   "snippet": "Titan Company has finalised a Rs 2,500-crore private placement of non-convertible debentures for eligible investors. The offering includes 250,000 debentures, each valued at Rs one lakh, divided into three series. The fi..."
   },
   {
-   "title": "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
-   "link": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
-   "source": "Mint",
-   "published": "2026-12-11T14:28:24+00:00",
-   "snippet": "Indian equities rose nearly 1% this week, supported by foreign buying in IT stocks, even as global markets sold off amid concerns over AI spending and interest rates. Sticky inflation and fresh listings could keep the ma..."
-  },
-  {
-   "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
+   "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
    "source": "Economic Times",
-   "published": "2026-12-11T14:21:07+00:00",
-   "snippet": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its DRHP in the coming mont..."
+   "published": "2026-12-12T11:38:44+00:00",
+   "snippet": "SEBI disposed of 5,077 investor complaints through SCORES in November 2026, as 5,154 new complaints arrived. Pending complaints rose 1.31 per cent to 5,976 by month-end, compared with 5,899 recorded at October’s close. A..."
   },
   {
-   "title": "Svatantra Microfin sets ₹104-110 price band for IPO opening December 16",
-   "link": "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html",
-   "source": "Business Standard",
-   "published": "2026-12-11T14:00:58+00:00",
-   "snippet": "The Ananya Birla-founded lender is seeking a valuation of up to ₹10,200 crore, with its IPO comprising a fresh issue of ₹1,365 crore and an offer for sale of ₹750 crore"
+   "title": "Stock market triggers next week: CPI inflation data, crude oil prices, FII flows among key factors to watch",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmZaR0pEaDhsdXpzT05UdEI3T0Nrd2hoTnRJSVZUYTdGaFhZcnctZTB0TWFEMjlrSmRuNGRyUHNVQ2pySG5DS1k1eE5OSGdCX25VVlliWk92Q1hZOU12NWM0UkgtQjl3R0xFUG1JT25GTmMwTXc4Z3RZczJ2cmg0OFIzMm9HRHdDYXFJZHE3azVlX2wxbXhqUDYtSVV1TXU4djhPckcxM09lSy1BYnpGNUVscF9LTnQ5ZzBTWmtLU3JmRWQ1TzhmVVlfV2dITXJkUm4zZ0dVR211QjBOMEhzbW1Ib2R0YWRXVFhXNtIB8gFBVV95cUxQYjlaV215TnZUMzlremMwVkFGZC1JUFE1VFRZUnprZ01VNG9EZmFpSTRLaXlneHRRNWhoNFV5cFlkYlQwb1RVMGNjejVBd291ZUVvYVpsd28tdXowaUlKUzdZTUhLa0x5OC1PV2UzcVN2dnIwNDFBdDRIV0ZxVHV5aHpBQ2VoZ0xnaWdGTEd0bEc1RmlLaXZQcmJXenNmVU1yXzRnWWh1RFlaV2dmVzloRGZQMnJTaW1RcENJWVlFVURabXExQ0pGR0J4ZXRzZ0NBN01CMjJKempEcmdyU25JNjRXNGhFejdpbkdzY2ZjY3pVdw?oc=5",
+   "source": "ET Now",
+   "published": "2026-12-12T11:14:47+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
+   "link": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html",
+   "source": "Mint",
+   "published": "2026-12-12T10:45:34+00:00",
+   "snippet": "Gold and silver began 2026 at record highs before sharp corrections, while copper also reversed after reaching a peak. PL Capital expects near-term range-bound trading but sees longer-term support for all three metals."
+  },
+  {
+   "title": "Weekly Stock Market Review: Falling Crude Oil Prices and Banking Stocks Lift Indian Equities",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmZzdGdaazZVdTQyTEFfU3RYbU5OQVVGSk9qbFZ1NS1MVFc4TERSWmM0OUwxSmdGUEdQZDQyYmlQUFBsenRIRE1vSU1GVVlqT1EtMmthc2hVcUpsNXR5X3NLNjNjVXdaaENpZHh0bEExZGIweDhpTTRDMmY5a1JDRDZ1V19sTzF1aDc0RU5xNm8?oc=5",
+   "source": "Hindusthan Samachar English",
+   "published": "2026-12-12T10:13:45+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
+   "link": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html",
+   "source": "Mint",
+   "published": "2026-12-12T10:10:04+00:00",
+   "snippet": "BofA Securities double downgraded PI Industries to Underperform and cut its target price 37% to ₹1,520, citing weaker farmer economics, Chinese competition, pricing pressure and delayed agrochemical recovery. The brokera..."
+  },
+  {
+   "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
+   "source": "Economic Times",
+   "published": "2026-12-12T09:50:34+00:00",
+   "snippet": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026. Bharti Airtel, SBI and ICICI Bank led the list, creating billions in shareholder wealth."
   }
  ],
  "usa": [
   {
-   "title": "Investors Value Public Market Proxies Over GPs' Marks as Tech Stocks Correct",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDhXeTB6Zy1WOU5KUXBCemZnR2VFcXZBX0RnM3BUS2Rlb2w3YW81ZldZcl9lR3hDalZQYzFldWd2dUNubDZEYzZGeFp0QXJzWTEzRjhtbXJTbEpKQjlmWE9vZEhaNC1CMHVHS25PR0Q5Zldkal9adGxyeGRNX0tLUzZjUVBNd1M3Yk9BSXk5VnpoQkdtLTAta0VlblJ0YkVXQjcweXkxOU1Ga21YRGxOMWJDVXNRSWJ5dVE?oc=5",
-   "source": "Institutional Investor",
-   "published": "2026-12-11T16:46:21+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
-   "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
+   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "published": "2026-12-11T16:42:00+00:00",
-   "snippet": "Wells Fargo has turned bearish on the stocks of both Uber and Lyft, with the market share of rideshare rivals expected to surge next year."
+   "published": "2026-12-12T15:33:00+00:00",
+   "snippet": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?"
   },
   {
-   "title": "OECD warns AI stock market crash and energy crisis threaten global growth",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRTNXZmFiTklWTE4tN1JtRzBaTk1UVnpEa0MxNERidFpjWXhQQzgyWEc5RGpuRF9oZlJtQ1lxYU1HU2VpTjVFM2lJS25LcGtUendIWVRnUlUza0ZsblR0eXduMjZuSWhra2pV?oc=5",
-   "source": "Beinsure",
-   "published": "2026-12-11T16:41:42+00:00",
+   "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnlqOEFHMDN5ek9iOGNMUjJqdU1NeUItOFZ0YUwtU2dDMTF6bW5KclJ2QlpwSm0zWmRKWGVoSzJRc21abm1DbERIaktaVUt0b2FidUFWRDFQRGVHWHJIbXFGU3NGMzNSYlRQOWR2UENGRVpCTmJuU3lVTE1EdmhPX3NGSml5d3B4T3c?oc=5",
+   "source": "MoneyWise.com",
+   "published": "2026-12-12T15:30:08+00:00",
    "snippet": ""
   },
   {
-   "title": "My 5 Largest Stock Positions Heading Into 2027",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3F5dXlYN3AzbHU4bkU2d0Zac0otY1lHQW5HcHRlVHVDU1Q0VUQwVnA3anhSM1FaX2U1dGIyRzNTUTBJLVVuVFZoaEZFTE1qRzl5SWtMUDIzWVgyMng1NlFWdXF3Unp6WmhfaDF5SzNvVU9mR2VMSUFsRFduYS1LWkVfNzRWVDVnNkFsTlBzQzluSjlJcFVkMFJyR3Nrems?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-11T16:35:01+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Four Takeaways From All-Night Stock Market’s First Week",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhtbzF3ZTlWUjR0QkdZdWU5UkUtcEFLYXdVdDlYVHF5QWZSdGk1eE9SWHhGWDdaYS1jUllET3RkN3kxaDN1aVVuWGJKQ3RPX2pfZXRxQWxOVjBGSjBYdEswemlkWWJaTVd1Z0R3VXg1VWhoU3dVU0EyRlFfVHlZZjVVU2Rac280aW5XYV9rZ2ZyaV9zeTNRTFFtVU1XZEl0T0diWENLc1pSalgzTzREbU13?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-11T16:29:45+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdxTHBzN2RHWlJ6VVVheVFXSUFNVDFTQXM4MDZWNVd1d2VONzdKTTh0U3NFSW5FZWtpODZnMDBCMDE1LTRpNUVGMzdqbzk5eDdQQlFjR3M0LVFrbDhEa0hjaEZTa05CMlV3ZTdQRGw1TVpiWEMtLUNFYkxOWE93NkkzWTM2TjJKUzYwZ05wTnNwYkc5ck5HQQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-11T16:27:34+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "source": "CNBC",
-   "published": "2026-12-11T16:23:44+00:00",
-   "snippet": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
-  },
-  {
-   "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWltTW9fV201REpzYzB0SmQwSDFtVmNoQTZjZjF3MFB4emdZSTV4dFVlVmhoLXlydl9ucExTLTZjRnFSRmQwQkE4cXpNZThfS24zNEUtSmtfRmI3aWxZaDVLblhZR1pVUXU3Zm93WE1MbVg5bjhlVDAxdXg2VHhUc21wVkIxbDFiV1FldjBReHZ6S0QxQW9hWVNnR1FERjlWNEtzejRwSGxydnJReUhqcFVQdUR6Q2xKbVNWNDhfdzBkZU04?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-11T16:19:50+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Why Micron Stock Popped Again Today",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnBwcmthQ3JZV2VXVGtxNlFDUzRIYjczamVDQjZjYXdwQko3a1FEOVRhRVpWeFM1VVNNdURPeW04MTN3RFRxX0ZXRjBrXy0yVTJ1U3FYejVqbVpkeW0wUlN2RDNtUXE2QlZPUVhrYW9uWDJHUW9ycFY0VkVFSXk1YlltenNjaXlmWlk3dGRLSFpicmJqY2VFWlZB?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-11T16:19:04+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "published": "2026-12-11T16:08:00+00:00",
-   "snippet": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028."
+   "published": "2026-12-12T15:30:00+00:00",
+   "snippet": "“My wife loves it and calls it her happy place.”"
   },
   {
-   "title": "I've Been Investing for 25 Years. These 3 Rules Have Never Let Me Down.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVm9FdDY4TVowSFA0Mmc1bTFYbF9MQVVMSTN6b210bFpzQjVLNmJtR1RldmNERjJfb0JRMHpIQ2pzdFltMlk2RHlFSlFOTm1fdmU5N0xkak5oMC1Cd19fTU1nOGl1WDk4UTNpLVNTeW1ONEhYR3lZa1g2WElFeVlJUDNqc0lFYlYxWWIwRndpaVFyMlk?oc=5",
+   "title": "Exxon and Chevron Stock Just Had Their Worst Day Since the Tariff Crash",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWFvVHZhRlZNd2FDUnB6U1FCbUN6blNUTl9NVVMxakVBTHYzUFBZMDEtUmUxeV9nbzFqS0QtRlZGdm1LNU44di1BRjNFZjFkcGUwRHlzUlY0MmRxUC1nUFVISDRoMjU4Qmd4Y2lfT2w1WlpGWndGQ3JwbC1UOWJOemZjV2xaNDJHT2d3ZDBn?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-11T16:05:02+00:00",
+   "published": "2026-12-12T15:27:28+00:00",
    "snippet": ""
   },
   {
-   "title": "Applied Materials vs. Broadcom: Which Tech Hardware Stock Is a Better Buy for 2027?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVVV1OU9FY3dyY29OR3NEeDhVcno5ZmZvNkpBOEsxVWhBSVJqQ1hUaVhvb21ZSnhhc3hQeDdKTk0xM3VlaV9XcTFROEdPaC1XaEhXWDFfYkN3bzkyNG5VT2Rqd2c5SHJnSDVnYUlQM1IxVk5kN3AtVlJESHIxM0VlS3dRcTVOVUh5QzR1Z1BFcVNIVWlwMjhScDVTRWE1b1ZkLXE5UHd3?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-11T16:05:00+00:00",
+   "title": "Nubank Bought Back Stock “for the First Time” at About 15x Earnings. Management Thinks It’s Cheap",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTVKWEtWejJDSk92WFVCZXFvNDhvZnp6dTNVSVA5cTBPWW9Va3AwMDU0VTAtTFRlWGczbC1mSUp6ZVlDaG1OUEZZcnR2TEZ4TlV5YzZaSXZiTVlDTWtaYnpaaTdkdDdvRzFuX0FPeVYwWGNYU18zTjBHdDRybzJhMVNuc1dDbE56bjQzWUFRUkxuOTJhOW1JZ283SQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:24:11+00:00",
    "snippet": ""
   },
   {
-   "title": "Prediction: This Is How Nvidia Stock Will Finish the Month of December",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWYyYTRDM2tvMzZyX0J4em9CMGpBa1J0U1hCY3pXS2RVNUw0elAwNW5YdHBjb1JMTkUwb0V4ekpCbFh1amFDcHJBekhPcUtGOXVWVFpnWGlOalhvbVVMU1Q2bzQyQnFYeXFsbHgxaGdkbFc5SDNVQnpNblBHT2NCOHprVDhmaU9NSEdGRXYwMjVaU1E1LWg1VURhTmhmNHhNejlfTXRGb1J6U25za3FBX0NB?oc=5",
+   "title": "Warren Buffett Paid $1.3 Billion for His Coca-Cola Shares. They Now Pay Berkshire About $848 Million a Year in Dividends",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONThhTFgtYm1tdC1BOUpvZE5jOXF6Q2xhUFlpbmk5Q0REN09GOE1yQ0Jfb0pneFU2Q0xGbUY0Nmh4UDhOYVlTbVZieGxQVmNjbGF6QW5yTUtnM1pxRmxxQVJFN2ZENy1zaTctVHdJVlRnZ0lSa0x2Ry00RXE2Y0NFUUNFaVY0SG9vQk8ybEJGSVl6Zw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:22:35+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
    "source": "The Motley Fool",
-   "published": "2026-12-11T16:00:01+00:00",
+   "published": "2026-12-12T15:21:01+00:00",
    "snippet": ""
   },
   {
-   "title": "The Stock Market Selloff May Only Be Starting",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdkJ4SU13dzBQUjVnT3VuT1h5ejZpbG84b1FoU0lNQzA2ZXVoajAwUXJHYUFNV0t6QTYyVEJvOFJFd0JnbjYzRzc3Um53M1hrczhDV3NOUGVSTW9KSURYNE14NXFYS3dkdG1KaTlTODlLUkRaSzd2dXRyMkZsNW1pMno3LUhxQ1BkdkpFMW15VQ?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-11T15:58:53+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Why RH Stock Tumbled Today",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1FkaDJOMzRwakxCdXJWV2pxY2NMTndyR0V5dy1CdFR0LVB0Ni1aek9zOFJQRU8zOHh3cmhlVENpc3NWRm5fQTlITGVyaVpadzRJSFRtZ19uSjcyUGRLaVdZRFpvV2E2UzRsWWJFaE5faUMwenczdTM4UlpUSnhWVGFGNG94SEVwdTFjYjB0MUdtUUxkUFE?oc=5",
+   "title": "Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblMzUlpMcVcySkZZVnNRLXVTTlNXbnRfQzFaZEtRV3VBNHRkWmNHTGtJWnl4YzJFYkJxUVEwLVhPcHB2SUxfMGlDamhTSXJBX3QxR0NZc1VNSWJUa2NiX1d0cGU1NWpFMG5Id1V4QXAzZEVvNUdmS2EyV3J5VUxHSHZISEZrVTdKcXlCaTFiYTZJN1hUQlFEZUZtS2FoZWM?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-11T15:57:57+00:00",
+   "published": "2026-12-12T15:15:42+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Can Thyssenkrupp (XTRA:TKA) Trade At A Discount After Cash Flow Warning?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG0wNndaVTJQcDNvb19yVi12b0VSbmp4RXRGbUNBM3FPeWJ6dC1COGlfRWZCb2FjZjFtdUZqWjJPRlFFUzVOenE4Z1oxWWtSNVdjUl9KNnJfWFlOQUM3Y3Jrb2JCS3JUMWE2VU5MUGt3aTVBek9IQUJsUk04d2djSUtYZXcxUkJ1MS1WVklZc0JyRkxKa0hLcWhHNVpLUzFSNHpF?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:14:01+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Avalyn Pharma (AVLN) Stock May Trade Above Fair Value On Book Value Questions",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVU3T0lzYnhVbUxxS2c2ZVpDOXg1d3VNcEJ5c1JObnZDaFoxTlNnWDZoODM3aE5zSm03MVllZWtucGFjMkp5LUUxNWRwQzkxeUtneDFSNjlsWUQ2T3JKTkROWWVvMDhscmdubW9WbS1pNzQ3U2x6U0VtaFU0WWRMcFVDNjRieUx0aFFlWG1GUXVaTlBSLW1qaA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:13:20+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGQ4bmdhMGpnRHNNb3lMaEpPdmlLX05lS0JWOTZpajN6NnBQaGlxRmhCYUFmR3dseUZYTEg3THJFQmZrUWN5VTVJRFh1Tnl4MGk3dUR3ZnFuOEhidXZlNlQzcWtNcUZUSWMwdjh6RmVsNTB5UUl2OVI2eDFIYWpZQjB2aDdvNG0zMC1odGJlVDRjaS1STUtiNFNBTk1ZeEhUZFJDT09nWTlhTGM?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:12:57+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVndlM05KcThldUVBNzNPNEFUdXI5aUNZeXUtV0FZZ1lzbUdjcTlCQU1tY2xFUTF1QkxSZU9oaUVkS3liWFJJQlQwRkdjeGZlNWZlQTZLbTRJMFNMVTdCUHhJSndXbVR4NnBSdnhVOWg0OGVCMHBhZThVbTZzZVphemd1NDVob0FuSFZPR01sVjRPSHVwcEtVSTVZSDg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:11:48+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Altria (MO) Stock Looks Below Fair Value On Future Cash Flow",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTJUczVMSXJaX2h6aVUyVTJELTJRR0dqTmlhbGJBdXAtQW5QUTNQckczWVg2dG1WeW9rOVhjNC1LVnUwTzlfWm54OTV5TjJsZFQ3WXBsN09yYVBldlBsc1lZR3h1QVF2TGh0cUMzQ1RrTlZoRUhkQ2tTVlV2eDdpcm1sX1lhNTRNVGdMQXBVR2ZCcnIweUZF?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:10:06+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "4 High-Yield Bank Stocks Retirees Should Buy Next Week for Reliable Income",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWEtVDZXanhLTDBfT1BrS0FhbkFaeGFxN3l4eHNfdklodFlhM3RQUmp6VWVzd01JcEdoaGxVSmpwYWFBZFZkUTlYN2RsMkdoY0xFM04zVkxCbU1BMURMYUwzLW9OM2RuWWVvSTZsejFqZHgybDZZNnQwUG14MnZWdnlXUjg4LTFxQkx4MTgteFA2aTg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T15:00:50+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT29DNnh6R1hNQnZ2QXN2RzR4ZS1aaEMtN213anc3eGMzdzhWMFZNSWxMc2kwYlgxSXZweU1xQjExVFVxYTM2dWptVDZMNWwwNzV3RkI1SUQ3Qy1BX2VWbWc4b1RZZmhuQzdZQkRvVnB4cEsxSzFBZ0VXYWZlX0ZiVGppSllVMHhMZWM3bE5XUDhlQXJvX0FqNTBFZVM?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T14:50:02+00:00",
    "snippet": ""
   }
  ]
