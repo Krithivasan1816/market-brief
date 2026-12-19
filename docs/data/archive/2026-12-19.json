@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T06:42:46.526913+00:00",
+ "quotes": [
+  {
+   "name": "Nifty 50",
+   "price": 25728.55,
+   "change_pct": -0.78
+  },
+  {
+   "name": "Sensex",
+   "price": 83654.4,
+   "change_pct": -1.12
+  },
+  {
+   "name": "S&P 500",
+   "price": 7301.33,
+   "change_pct": 3.33
+  },
+  {
+   "name": "Nasdaq",
+   "price": 24888.18,
+   "change_pct": 5.51
+  },
+  {
+   "name": "USD/INR",
+   "price": 92.31,
+   "change_pct": -0.08
+  },
+  {
+   "name": "Gold (USD)",
+   "price": 3677.9,
+   "change_pct": -0.32
+  }
+ ],
+ "india": [
+  {
+   "title": "Gold, silver prices buy range - Gold near ₹1.23 lk/10g, silver at ₹1.4 lk/kg; MOSL's Navneet Damani sets key levels",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-buy-range-gold-near-rs-1-23-lk-10g-silver-at-rs-1-4-lk-kg-mosls-navneet-damani-sets-key-levels-11797659031127.html",
+   "source": "Mint",
+   "published": "2026-12-19T06:23:15+00:00",
+   "snippet": "Motilal Oswal recommends gradually accumulating gold and silver during price corrections, citing attractive buying ranges but warning that volatility and a quick recovery are not assured. The brokerage is more bullish on..."
+  },
+  {
+   "title": "Top 3 stocks to buy under ₹200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
+   "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html",
+   "source": "Mint",
+   "published": "2026-12-19T06:15:51+00:00",
+   "snippet": "Stock market prediction: Mehul Kothari of Anand Rathi believes Dalal Street bias is sideways to positive"
+  },
+  {
+   "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+   "source": "Economic Times",
+   "published": "2026-12-19T06:14:07+00:00",
+   "snippet": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, geopolitical risks an..."
+  },
+  {
+   "title": "Zen Technologies - Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRXdsLXFfMEpVVEdVUGhSRFJXcFJTMUxMcDBWSlhKQXh4Mzh5UUplTkpEc1Q1c0pPR2YwRzZhbnR6QTJMYkROT3BibXAzU29Hc25fX1duZ3hUcTdWX0hxRjNnZnJZbERfV1FGcWdyZlNicWY2Mkc0VVI0M0YxMUFuSzZNZk5nRDFCZnd1aGlscGN5d1NNbEkzcDBmZ29vdDBlVXN4SE5VOF9aN2FBUDNSQVhDdzJ2SldVbGtRQ20zWkM5bmZOZ0lkcUNFQWhMOENCNlpGR0I0NEc5enFsY2NUTHEyYlpZMDhpVHNhOHJUNjBQNXplbDdoWDVSZzVQWEt2WUJHZ0xma0pQaU0?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-19T05:18:47+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Is Santa rally a myth or reality? What Sensex data over past 10 years indicate",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZzZXdXluVEZON1F3U2N0ZGh0bVBNdUNZZ1dEQ1ZhTWtzVjl6bXFVck1rWFBhbEE5SGFPd3EzLXpNaXB0cEg5dk1GZ01MVmU2a3Nuc3N0QkxNTkdvYWEyQ1JqeVdpelIzbGZVcnNEdmFod3ptMHI2NDZMUmxZX0YyVG4tLVUyRGlsSU9YMlVBbTU0WXRSWW5YSEljX0dUOF9kTEd5VjdvVklBQTdzTzhzazFsWU9TQTdKNUQ1bnNOYVhsd2x4VXV1MmZzYXZEQUN3MEZNVWI5TGt3T25MZVlIOWM0a2xsZ9IB6wFBVV95cUxQdkY2TTF0Skk1R25FTHhKRUdSalJFNUNLVlpHNUhuUXo1bGpGWVVWQVFXaUxaZDdGTXhMdGczMm9YS0Nob2YtSE1KeG9vS1FubVNnc2M5WDl3Q09HRk93WDZrN0t5T01ubUdLMC1COHJ4N2hQZV93Qi1UVGNWd2tMMHZaNExtQ00xZjkxOGlINUtybWstSld1czFNcFBmU2JlX2FRSzAxZlVGb1kzZEdyQ2ZJQXFPck92ZUNMX0hZZXo3cFV1Tjd1QWx3d2Jyel8zR3o3bjBrb1pwWVV2UEtMM2NZY1o0ZTNDY0tB?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-19T05:06:21+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+   "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+   "source": "Mint",
+   "published": "2026-12-19T05:03:28+00:00",
+   "snippet": "Vedanta Aluminium will join FTSE Russell’s global equity index, potentially prompting about $320 million in passive-fund purchases. The inclusion comes as shares have fallen 33% in 2026. Investors are also watching a pro..."
+  },
+  {
+   "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+   "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+   "source": "Economic Times",
+   "published": "2026-12-19T04:57:13+00:00",
+   "snippet": "WazirX data shows investors actively bought Bitcoin during major market declines in 2026, with buyers outnumbering sellers. Buying interest remained strong even after sharp sell-offs, reflecting investor confidence."
+  },
+  {
+   "title": "Stock Market 2026: 6 Events That Shaped Sensex, Nifty",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2w4SWh3clpBMTJxNlN3V05QWnJLTDQ3VnlnUV9tWm5oYi1JbzNOaUZZTFUxZkxmLW9leVdpQzZvRDJsN1psaGlXT21FR0ZvMnlOcHNkbXI0RzUzR2NPUnlkdUZGMTV2YlVCNjRxczIyZms2aHlxNUVDQktKQzNtUS1TUE00aGduN2FMRlE1SnVnSS00UXM3ZHpB?oc=5",
+   "source": "HDFC Sky",
+   "published": "2026-12-19T04:52:37+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Sensex, Nifty open lower as dollar strength weighs on sentiment",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVG8tbl82TUFqcWYzYXBqZ1hjQ0hJTlA1dmx0RW0zTUpwbEl3MmNLX1pxS1c3dGs2Z3JGV2laTU00UVhqUUFNRFVtOWtmX3Y3V0NhLXhnOEdjeVBwbXBfMFFEeVVIamp4OVU5TTNzU1NqV053NS1xRWJPSHdlNmlubzZBWlZBakc1MllwYmJXYU5rNzRBdEMxTWJJdDdVYk5Qb2FBUklzZTZsTlY2M3JocHoxT1c3dw?oc=5",
+   "source": "Awaz The Voice",
+   "published": "2026-12-19T04:48:14+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Johnsoncab Electric. Nine Monthly Results, Nine Monthly Earnings for Johnsoncab Electric.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0hIek5kZHZhZGRrejZBVjZSODZjenk2ZWp6c2hLLW9qNlkwSm1NQ010Y1NHR2tzanp3ZDc0MTNZYnRER1NYclIySlNMVEswQUNSYkp0d1dMZjJibmtEX0tIZzR0Mm5RMWZuMk9EOTY0bmJNRW9PSVZ2UUlNc0ZfZ1VwcWNodGVhV09HeVlHeUx1Zw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-19T04:41:15+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+   "source": "Economic Times",
+   "published": "2026-12-19T04:37:26+00:00",
+   "snippet": "ICICI Direct remains bullish on Indian equities for 2027, projecting Sensex at 1 lakh and Nifty at 30,000, while recommending 10 stocks offering up to 28% upside potential."
+  },
+  {
+   "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+   "source": "NDTV Profit",
+   "published": "2026-12-19T04:30:13+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Nifty and Sensex End Week Lower Despite Friday Rebound",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTMzZWYybHNVU2dTZ1FkcXBvLU5OZUhEaXFXanBVVF9Mdm5tMS1rWVNRcUczS1BnckxkZ2JCblB5cHBXSU5YdGhYc0JVSWZ2VFVEUjl1UEFZeHp0NzdFQzlyUjRfSHVibWNTV19ucHBoRjhVc2pxeWF1aEc2dUFTRU9jTlpsSTQ?oc=5",
+   "source": "Goa Chronicle",
+   "published": "2026-12-19T04:29:39+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+   "source": "Economic Times",
+   "published": "2026-12-19T04:19:31+00:00",
+   "snippet": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dol..."
+  },
+  {
+   "title": "European shares gain as investors digest ECB rate decision",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+   "source": "Economic Times",
+   "published": "2026-12-19T04:18:43+00:00",
+   "snippet": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another incr..."
+  }
+ ],
+ "usa": [
+  {
+   "title": "SigmaRoc (AIM:SRC) Stock Looks Below Fair Value on Cash Flow",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmN0c2xGdjRKeHEzOVg3TWJ1b0FwUk50eHUxNmNaNV83TkY4TzVjSWdHN0k5bVVDWkJSaGZkMU4xbDgxOHFRMFRfR09Xei0zeVZlRVE2Q0JhVW03RmNJRE5uOTBZSkFzaHpsS3c0RzRhd3lFcjVwcGNqa21PUzliSklOSTBtbGkxMDNURGpsTGN6WTNldFdvZA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T06:09:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Kontoor Brands (KTB) Stock Still Looks Below Fair Value on Cash Flow",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzVvUHpHUWdfTnI0SDl4a1BjUDJzUHZxa29YeTJtMVZWMEt3MlMyX29HV3RPaERSOEpqN3NUVDRRQXJVa2ZydUpsV0ltNGxPTDBYeHdNcVh2eGVBZnNzVXBJaUl1VEpua3JSMWxyRUoxX21QZXByeHR2NDNPc3hKQUw5SW1NUXZubzBrQ054WlZkVmtaVmdmZDdYcw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T06:09:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Axon (AXON) Stock May Be 9% Undervalued Despite Oakland Drone Vote",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTE9Ia3l1WjNFU2tYNzRCeTZkOEtfb0JSOU9nY19pZW43LVlXWkwzMUp2RXIzTVh0ZzVWTFBIdFdkRjYxLWZ0dWE4Q2thMlhYZWF1VktKcWdxVGJkSDhyR2RLcnpuSXNlM0VUR3FLZmZ6cS1RU1dpU0I1bUdOMWVaN25ZYXJ1Z0FBblNXUHI2Zw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T06:08:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVFVrdkZSTU1xOC15UnVCR1Y2SFZaWTlKOTVfUmRVa3F1Z2RJeWNPcFB6UXYwcGEycjNfUE5aeUstODktaWE2N2NhTGExdXAzZFhaekU1NjBDZVJfbGpnWFB0cHZ4a1hMblVvU25zNDFqY0R5OFhkSmh5dlh2Mmx0ZUZSUHlFZDZiSnpOb3QzYzlLd2Z6QmRUR3luSFdZTzQ2ZmZBcTNvTjRaVnZyWHRJelp5U3Q4NHFkSEtucXdYX2pmZllQNmMyOURLclYtQVgzZ1F4azZwZjhSU21zNnk0WE02TVdud1NLVy1ya0FKN3pVcDVtNHR5X0NISkdRZHdMRkk1QXdieGZKQQ?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-19T06:00:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Introduction to Liquid Alternatives",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXY2ZVJzTkIyYkpUVEVoMmJxaU1aWWI1RDRCZGFnd1dLNktUOGhhOWZIRmF2dy1xYnJ5TU9MdjZHNkFGcnY5RGlyd2lXN0dSTnhPLUJYeXFlaWFEcC1MdmJIY2VxZ0paNFpWVGp6enI3QnB5bTJHOTQ1czIxbVBjNlNLazZuUWdWNFc0ZlRrUDUwaUI1STBpd1M2REtMd1NmZlRHUkFrbHpYaDRtMG9UeUtQcWI?oc=5",
+   "source": "BlackRock",
+   "published": "2026-12-19T05:19:11+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Introduction to Private Markets",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkRXcVZBV3lUcUw2Z3ZvN04ycjExVmUyUFlUd1BaY09zOVhPd1hCb1NwM29VazdOZjBCNWpGOWxVQVUtdS1IeEJqTGlOcXNiaUx2RC1xWFp1b3NnU0ZXYUd2QWVpUl9WcjJtdmhSVzdIanhlM0dYajlvUWg4b3g3SEtIc293VkloNnV4RXFMS1VIMDBpeUhGWjRfWXFSQzBtZlFaR3F5M1BseTU4b2Zj?oc=5",
+   "source": "BlackRock",
+   "published": "2026-12-19T05:19:11+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Edison International (EIX) Stock May Be Below Fair Value As Wildfire Claims Near Deadline",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnBQb0tiNm1wcWtzOEVwc1hLdkJyam9WdEJ4eWlqRTlzTk5Iei1DN3pWR2c0VEp0M05ZTHFTLVh2X2o1TjJYNlR1TWFfUUpKQ2NaTWhySzhqSXNOS0VWekowVWRUUzlSSHFhSGlyMHVha1JRX3MtdHdBUEZHQm1nbFJRTnBWblRNZnE3b0lBYldndHJGcHRZWFhoSVEyNXla?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T05:16:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Compass Diversified (CODI) Stock Still Trades Below Fair Value",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkVqNUxNNTZsMG9QaXNJSEdZaDljVWlpYmVEckFKbFJYd1ZYX3AwakhUWGxQU1IzaE53XzNZVnVQUVN3MC13MzFJNHd2VmtLNjZDWE5YUFJ3a2lFa3YtQlhHRWRDTzJaUC11ZlVwZndsaTNsMElWRHQ2WHBJbGVibjFWajBoVXF5YUx0VkNxRDVqdHN2UE1wOTdCUjRCaXc0UW9Z?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T05:12:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Could Christmas toys of yesteryear beat the stock market?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnJvMTQ1cjFDcXlZWThiWUdFLTJGR2U4d0MxNEk5dkJCWGp2V3pVSTh4OUlSazV6eDVQd2t3bjNGTVpvd3BENl9QcUg5amwtMnJGdHdhUU5MZGFzbVZxWWwyLUNfbVFfYnJoMEFzWmF6S2l4Vk5taXRKd1hTaE1DSUpSTUk?oc=5",
+   "source": "Financial Times",
+   "published": "2026-12-19T05:04:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYmc3TGR3NG11YUIzVEJvdldnSnJqZnN3UGExb0R3UUVUUW82eDd4VkVMN3ZGcWJWcEFCcmlQZGk5WS1SZHQxZnVncHBTNUVpUkVkblRIWVZDbmU1bFZmZkFndXNHSWRzcVlhNklzUkJFTW1rMnlqd2JYSHpkYllXR1ZYdFRkQ1J2TFJhTnJlVi1sU1pKcGo0OGVrdldBd0F5VERVOWRpbHFPRmRsQjMxNXRnRHYxSm40cWZhZXR4N2xobW1LTlJXdll5RlJyVGV1VmF1WDMwa1l1Y3pBVVhVbXVJSkEyYjRpMjJjZzNHM0l4cVVTSDB6U2lhMWVadldaMkYyeGY5aGtxNjJfR05lVVZtb0xEY20zVTVsVUktNElZVUpa?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-19T05:03:01+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3ZaeHpHb1ZISEx5YnM2djBXM1BZVG5mX0tlNXU1VXA3akZseUt1Wm5GeVhCRzVZMXJJWnY0MEZJem5nTHJaMVZ5SU5acEZ5Wnp3QTZncWo0bXN0M0poZVRzS2RpNmx2Z1k4QXVLeGlyRmNfdHIyTEdOSlZ2N2FaQjgyS2pjVkxpalZ6VnZDb2MtYlpnc2hBLWw2WkxxNlFoZ1BSdU0zUFVxR0xvUlFyU3YwZTl6VlVfY2RuR2swRHdvVUJLcU43Q0dLb2J0Y09YckhoZXdab2hDOC1CY3d0WGc0MkF3dw?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-19T05:00:02+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "3 Monster Stocks to Hold for the Next 20 Years",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzlqb0FFb0lRd0hTQS04Um9ReVl0WllSZDdjMXJCc0pUaGdnWXJoTzE0a3BMNjZTSXhXeDlta2FFVE1HbzRCdXZsUnVCSVlYTWU0TVZKdEtTcmJEcEZfd1o0Mk1OOEU3UHRqdmVudzBWeTZMcHFtSGl4TW8wcl9VcEZrZHAyWlNIQWN5ZjZpeFZsbW8?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-19T04:30:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "source": "CNBC",
+   "published": "2026-12-19T04:28:46+00:00",
+   "snippet": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing."
+  },
+  {
+   "title": "Frequency Electronics Stock Gets $19 Million Space Contract What Changes Now",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEl6ODhPU2FJUVdndEY5QVhnX0VMMnhib043VUNpMWsyTzFFRlhyTzd2LUZkZ3Nsc0dIYTdTT1VkamJzTkVaTVZ3U1pYNVd0RGRvZ2ZJSWJORVJtckZnczRvNXlIYlNiazVGLUw4TWtKd2RCNUJyaG5vc1BUcndrOUNELWxpMU5XQmd3d3B6MzhNQzMxd1h2Smc0d2o5cUpuZkE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T04:23:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Darden Restaurants Stock Is Up 6.0% What's Changed After Guidance Raise",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHA1NnpiVkhHNTIxbFN3NjZlQTREWkFFbFNxYnZXejFVNmRnSldJaTdQdldLUWYwajlHaXZpYmd6Und5M1dER19SVUpFVGpGLXkzRUZEbm56MlpfOXE2aEp6T3NXRWpZdUt5ZmxnQjJKN05LSFRvbGt5bjN4Y3pLZ3RxbnJpbzZCVGI2YW5jYzk3aTM2clBVNw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-19T04:21:00+00:00",
+   "snippet": ""
+  }
+ ]
+}
